@@ -1,0 +1,290 @@
+(footprint "CP_Radial_D18.0mm_P7.50mm_L35.5mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CP, Radial series, Radial, pin pitch=7.50mm, diameter=18mm, height=35mm, Electrolytic Capacitor")
+	(tags "CP Radial series Radial pin pitch 7.50mm diameter 18mm height 35mm Electrolytic Capacitor")
+	(property "Reference" "C42"
+		(at 3.75 -10.25 0)
+		(layer "F.SilkS")
+		(uuid "9a014c08-df19-486d-9e17-5f8506bf055e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "6800uf"
+		(at 3.75 10.25 0)
+		(layer "F.Fab")
+		(uuid "4d2171f8-c78f-4594-bab9-b9d93366636a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "175c2462-60ca-4f53-a265-5fe0b65d9fb6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Polarized capacitor, US symbol"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7028b422-3ac9-452b-8108-3ef34d941b5f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC#" "C700876"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc2e2885-4330-46f2-af98-7dc56d40fc25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Generic Allowed?" "yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc6fb868-52a5-490a-ba1f-3e21c51d0add")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Rubycon"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbe5ae7a-c694-4ade-bbc0-8c9df8089e38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Part Number" "35PX6800MEFC18X35.5"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97765e38-0501-4bde-847e-092453017fee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "cost" "1.36"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1c0b2003-2e0e-4af1-8764-799da6e1f15e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "CP_*")
+	(sheetname "/")
+	(sheetfile "Modular MiYR interface.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.25 2.8)
+		(end 12.75 38.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6cbd9b8e-a7bc-4676-93ac-d68513613321")
+	)
+	(fp_rect
+		(start -1.9 -1.8)
+		(end 1.8 2.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "092b5ce0-c9af-42b7-ba60-3ac0829a5d3f")
+	)
+	(fp_rect
+		(start 5.7 -1.8)
+		(end 9.4 2.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "876b11ab-6f7d-4f72-88ba-26e10dd3561b")
+	)
+	(fp_rect
+		(start 10.2 2.8)
+		(end 12.75 5.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1bfe69d5-e931-499d-98f6-792879e53355")
+	)
+	(fp_rect
+		(start 10.2 36)
+		(end 12.75 38.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "9e0565f3-78d2-4ae1-9456-a7e86442b7f1")
+	)
+	(fp_rect
+		(start -5.25 2.8)
+		(end 12.75 38.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b85d45d4-1506-4d96-b8b6-e38b796400c8")
+	)
+	(fp_rect
+		(start -1.9 -1.8)
+		(end 1.8 2.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "eaee089b-67af-42ce-b8e0-e77201b22145")
+	)
+	(fp_rect
+		(start 5.7 -1.8)
+		(end 9.4 2.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4f51acd0-920a-45d3-9484-48ae2d3fd7fd")
+	)
+	(fp_text user "+"
+		(at -0.7 2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "06319afc-c851-4631-a76d-4bc2b1b902ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at 6.9 2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e4287cf9-f064-44dd-8be0-d722e15aa368")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "- - -"
+		(at 15 37.5 90)
+		(unlocked yes)
+		(layer "F.SilkS" knockout)
+		(uuid "4e28ae98-43dd-48ce-ac98-0c032668312c")
+		(effects
+			(font
+				(size 7 6)
+				(thickness 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 0 0)
+		(layer "F.Fab")
+		(uuid "eec3ea13-eaf7-41b0-840b-72c2937b8fe1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.104167)
+		(uuid "b9b27160-1850-4836-a2cd-24ccc14d03f0")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "42141d48-d7bd-4c31-bdb0-b9e2ddd2bbfc")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D18.0mm_P7.50mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
