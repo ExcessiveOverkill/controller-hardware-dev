@@ -3898,6 +3898,12 @@
 		(uuid "2a002dce-467b-44cc-ae72-8b16d46e47c3")
 	)
 	(junction
+		(at 377.19 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a440990-236d-426f-aae7-02a4925a43b9")
+	)
+	(junction
 		(at 123.19 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3952,6 +3958,12 @@
 		(uuid "5d5670b3-43cf-4392-b6cf-0706ad69307b")
 	)
 	(junction
+		(at 381 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b91688f-fd2b-4d1a-8003-4a10c54f8665")
+	)
+	(junction
 		(at 58.42 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3980,6 +3992,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80fcc504-7088-4780-9f2c-6ca26f26ea3a")
+	)
+	(junction
+		(at 381 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "845faa2c-b334-46fa-89c5-1317258c3b04")
 	)
 	(junction
 		(at 27.94 176.53)
@@ -4110,10 +4128,6 @@
 		(uuid "b56c475d-8cde-497d-a372-0965c3bae436")
 	)
 	(no_connect
-		(at 189.23 74.93)
-		(uuid "e15d8b9f-f433-4cef-97c6-99436847aa76")
-	)
-	(no_connect
 		(at 189.23 57.15)
 		(uuid "e85f7a7d-69d2-4c08-ad8f-937718347163")
 	)
@@ -4130,6 +4144,16 @@
 			(type default)
 		)
 		(uuid "035813bb-1163-4c00-a264-0a0934b0379b")
+	)
+	(wire
+		(pts
+			(xy 383.54 105.41) (xy 381 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "059a9b18-d079-4243-9fdf-786cc8aec731")
 	)
 	(wire
 		(pts
@@ -4173,6 +4197,16 @@
 	)
 	(wire
 		(pts
+			(xy 402.59 110.49) (xy 402.59 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6416e9-17ab-4130-ae3b-43af1914e80a")
+	)
+	(wire
+		(pts
 			(xy 196.85 102.87) (xy 189.23 102.87)
 		)
 		(stroke
@@ -4190,6 +4224,16 @@
 			(type default)
 		)
 		(uuid "0ff67e00-b84f-44c4-b106-26b3c040c8d5")
+	)
+	(wire
+		(pts
+			(xy 196.85 74.93) (xy 189.23 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1441e6b9-8a41-4fce-b0d1-b4da12b6c2f8")
 	)
 	(wire
 		(pts
@@ -4240,6 +4284,16 @@
 			(type default)
 		)
 		(uuid "1b3a7ac2-20d8-4a1a-8acc-3eef180f312c")
+	)
+	(wire
+		(pts
+			(xy 377.19 152.4) (xy 381 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22b718e3-1003-4c6c-960b-d751ef620caa")
 	)
 	(wire
 		(pts
@@ -4310,6 +4364,16 @@
 			(type default)
 		)
 		(uuid "2a4f9b47-fffe-489c-a04e-d1d590f338fc")
+	)
+	(wire
+		(pts
+			(xy 314.96 148.59) (xy 328.93 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a56d5cd-31c6-4f62-ae25-b7865cc2a62c")
 	)
 	(wire
 		(pts
@@ -4573,6 +4637,16 @@
 	)
 	(wire
 		(pts
+			(xy 328.93 148.59) (xy 328.93 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61111319-6cef-43c6-bcfa-5ced9a6408a6")
+	)
+	(wire
+		(pts
 			(xy 45.72 57.15) (xy 49.53 57.15)
 		)
 		(stroke
@@ -4803,6 +4877,16 @@
 	)
 	(wire
 		(pts
+			(xy 381 100.33) (xy 381 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "975a73c5-eb5f-4f1f-85f0-06cb61f27a33")
+	)
+	(wire
+		(pts
 			(xy 153.67 57.15) (xy 135.89 57.15)
 		)
 		(stroke
@@ -4853,7 +4937,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 152.4) (xy 381 152.4)
+			(xy 363.22 152.4) (xy 377.19 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5043,6 +5127,26 @@
 	)
 	(wire
 		(pts
+			(xy 314.96 144.78) (xy 314.96 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5391e9b-ae45-4a51-bb49-162d9e2f39bc")
+	)
+	(wire
+		(pts
+			(xy 402.59 110.49) (xy 381 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07aa33d-8d09-4fcf-822d-33a48a2589b2")
+	)
+	(wire
+		(pts
 			(xy 46.99 34.29) (xy 58.42 34.29)
 		)
 		(stroke
@@ -5090,6 +5194,16 @@
 			(type default)
 		)
 		(uuid "d533c831-61d0-494c-9236-6e2bff499cbc")
+	)
+	(wire
+		(pts
+			(xy 377.19 148.59) (xy 377.19 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6aa8e20-92c7-4fad-826f-5a2d93023b68")
 	)
 	(wire
 		(pts
@@ -5170,6 +5284,16 @@
 			(type default)
 		)
 		(uuid "e16e841c-240b-4000-8f34-bfac76a632af")
+	)
+	(wire
+		(pts
+			(xy 383.54 100.33) (xy 381 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e18bc578-4e62-4df1-aa36-b880fc7af190")
 	)
 	(wire
 		(pts
@@ -5421,6 +5545,16 @@
 		)
 		(uuid "007b8261-58ea-4605-a321-41dbaf6e898e")
 	)
+	(label "TX_LOOP"
+		(at 383.54 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "03b26dbb-61cb-4448-8771-1bb7ce851829")
+	)
 	(label "OSC"
 		(at 149.86 62.23 180)
 		(effects
@@ -5520,6 +5654,16 @@
 			(justify left bottom)
 		)
 		(uuid "1fba9038-8edf-4ddf-8fe2-585c4991d451")
+	)
+	(label "TX_LOOP"
+		(at 196.85 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21626699-5ff7-44a6-b720-ed9a8ee7aa89")
 	)
 	(label "FPGA_CLOCK"
 		(at 196.85 95.25 0)
@@ -6404,17 +6548,6 @@
 		)
 		(uuid "5561448a-2bc6-47fc-951c-fecdb01c329a")
 	)
-	(hierarchical_label "MODULE_TX"
-		(shape output)
-		(at 403.86 111.76 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e3b2e24-1907-4964-9767-b30adecd38aa")
-	)
 	(hierarchical_label "INITN"
 		(shape bidirectional)
 		(at 191.77 210.82 180)
@@ -6538,7 +6671,7 @@
 	)
 	(hierarchical_label "MODULE_TX"
 		(shape output)
-		(at 381 100.33 0)
+		(at 383.54 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7566,6 +7699,83 @@
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
 					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 377.19 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fbf2b57-4d1d-4d6e-986b-077c7744f18d")
+		(property "Reference" "#PWR0499"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 377.19 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 377.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 377.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62c49a66-90ba-47dc-8f55-47316bd615b2")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
+					(reference "#PWR0499")
 					(unit 1)
 				)
 			)
@@ -9255,6 +9465,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 314.96 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bec75fc-1677-4b41-8f6e-df37c21b20b1")
+		(property "Reference" "#PWR0498"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 314.96 133.604 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 314.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6c36a48-bc01-4a5b-960e-fd8d917aa329")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
+					(reference "#PWR0498")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74LVC1G126")
 		(at 368.3 100.33 0)
 		(unit 1)
@@ -9392,6 +9679,118 @@
 			(project "Serial Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
 					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 314.96 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e155305-8477-4a34-b5a1-3a266338cab7")
+		(property "Reference" "R422"
+			(at 316.992 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 314.96 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0f1b7e5-0af7-4124-926d-5e3a1a738b93")
+		)
+		(pin "2"
+			(uuid "fcb19dae-afa8-4593-8757-ec31617b0ebe")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
+					(reference "R422")
 					(unit 1)
 				)
 			)
@@ -10458,6 +10857,118 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 377.19 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa9aed41-d388-466a-a779-834372c9664e")
+		(property "Reference" "R423"
+			(at 379.222 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 377.19 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 377.19 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d5e01cf-b7b6-43b5-89c6-ee3dc5f05f42")
+		)
+		(pin "2"
+			(uuid "33341ee0-f003-40ce-9411-c339215b3adb")
+		)
+		(instances
+			(project "Serial Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/d560378a-ab8a-456e-8aa6-8138f3a40595"
+					(reference "R423")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 337.82 139.7 270)
 		(mirror x)
 		(unit 1)
@@ -10901,7 +11412,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 403.86 104.14 0)
+		(at 402.59 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10911,7 +11422,7 @@
 		(dnp no)
 		(uuid "b3f74573-48aa-4ea6-8bae-8b82bf7d3b91")
 		(property "Reference" "#PWR0496"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10922,7 +11433,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 403.86 100.584 0)
+			(at 402.59 98.044 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10932,7 +11443,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 403.86 104.14 0)
+			(at 402.59 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10943,7 +11454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 403.86 104.14 0)
+			(at 402.59 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10954,7 +11465,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 403.86 104.14 0)
+			(at 402.59 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13168,7 +13679,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 403.86 107.95 0)
+		(at 402.59 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13178,7 +13689,7 @@
 		(dnp no)
 		(uuid "f00e87e7-67be-429b-a5c0-8f29fa59b223")
 		(property "Reference" "R421"
-			(at 405.892 107.95 90)
+			(at 404.622 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13188,7 +13699,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 403.86 107.95 90)
+			(at 402.59 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13198,7 +13709,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13209,7 +13720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13220,7 +13731,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13231,7 +13742,7 @@
 			)
 		)
 		(property "LCSC#" "C60490"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13242,7 +13753,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13253,7 +13764,7 @@
 			)
 		)
 		(property "Part number" "RC0402FR-0710KL"
-			(at 403.86 107.95 0)
+			(at 402.59 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
