@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(uuid "ab8d9c57-0225-4eba-8e69-68104344e230")
 	(paper "A4")
 	(lib_symbols)
@@ -48,17 +48,23 @@
 	(sheet
 		(at 166.37 33.02)
 		(size 29.21 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d560378a-ab8a-456e-8aa6-8138f3a40595")
 		(property "Sheetname" "MCU"
 			(at 166.37 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -68,6 +74,8 @@
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
 			(at 166.37 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77,43 +85,43 @@
 		)
 		(pin "MODULE_TX" output
 			(at 166.37 95.25 180)
+			(uuid "41da9461-59d0-4267-a5fa-d3f3b7df712e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "41da9461-59d0-4267-a5fa-d3f3b7df712e")
 		)
 		(pin "MODULE_RX" input
 			(at 166.37 97.79 180)
+			(uuid "47ff970a-2539-48fc-989e-432be55eb5b5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "47ff970a-2539-48fc-989e-432be55eb5b5")
 		)
 		(pin "CONTROLLER_RX" output
 			(at 166.37 91.44 180)
+			(uuid "906b464b-0fa3-47ea-8019-634959aee0e4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "906b464b-0fa3-47ea-8019-634959aee0e4")
 		)
 		(pin "CONTROLLER_TX" input
 			(at 166.37 88.9 180)
+			(uuid "4a3790f9-6b6d-4288-95ed-d731339893be")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "4a3790f9-6b6d-4288-95ed-d731339893be")
 		)
 		(instances
 			(project "16x Card Module"
@@ -126,17 +134,23 @@
 	(sheet
 		(at 71.12 30.48)
 		(size 29.21 72.39)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e9bc8300-841d-4524-a11f-2bfba2a15d2a")
 		(property "Sheetname" "FPGA Connector"
 			(at 71.12 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -146,6 +160,8 @@
 		)
 		(property "Sheetfile" "FPGA_Connector.kicad_sch"
 			(at 71.12 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -155,203 +171,203 @@
 		)
 		(pin "MODULE_RX" output
 			(at 100.33 97.79 0)
+			(uuid "aa377361-8bff-4b89-b6fa-daa325a40112")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "aa377361-8bff-4b89-b6fa-daa325a40112")
 		)
 		(pin "MODULE_TX" input
 			(at 100.33 95.25 0)
+			(uuid "5b83483a-4842-48a5-b4de-a16d30f409b3")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "5b83483a-4842-48a5-b4de-a16d30f409b3")
 		)
 		(pin "IO_2" tri_state
 			(at 100.33 44.45 0)
+			(uuid "35096c99-934d-4e5d-9c14-88bbe457c413")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "35096c99-934d-4e5d-9c14-88bbe457c413")
 		)
 		(pin "IO_1" tri_state
 			(at 100.33 41.91 0)
+			(uuid "6fb2783a-9012-447f-b5cb-964142a393ad")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "6fb2783a-9012-447f-b5cb-964142a393ad")
 		)
 		(pin "IO_3" tri_state
 			(at 100.33 46.99 0)
+			(uuid "8cf192f9-da1a-4554-94f7-4b4863a1866c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "8cf192f9-da1a-4554-94f7-4b4863a1866c")
 		)
 		(pin "IO_0" tri_state
 			(at 100.33 39.37 0)
+			(uuid "4454a6e6-3f41-4ecb-aa7e-f77cd15c2afa")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "4454a6e6-3f41-4ecb-aa7e-f77cd15c2afa")
 		)
 		(pin "IO_4" tri_state
 			(at 100.33 49.53 0)
+			(uuid "b38de688-4002-46a6-b602-dfc178bbf7a5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "b38de688-4002-46a6-b602-dfc178bbf7a5")
 		)
 		(pin "IO_5" tri_state
 			(at 100.33 52.07 0)
+			(uuid "c2549a7d-7dfe-486f-83ac-6c427e49a73a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "c2549a7d-7dfe-486f-83ac-6c427e49a73a")
 		)
 		(pin "IO_8" tri_state
 			(at 100.33 59.69 0)
+			(uuid "959c5e3c-9f89-472b-991f-4b9328ccd9bb")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "959c5e3c-9f89-472b-991f-4b9328ccd9bb")
 		)
 		(pin "IO_7" tri_state
 			(at 100.33 57.15 0)
+			(uuid "0bd89731-a2e0-4fd5-a21b-89189d3da90c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "0bd89731-a2e0-4fd5-a21b-89189d3da90c")
 		)
 		(pin "IO_6" tri_state
 			(at 100.33 54.61 0)
+			(uuid "23a3a143-7f0d-46b7-bec8-0f645cb67ed1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "23a3a143-7f0d-46b7-bec8-0f645cb67ed1")
 		)
 		(pin "IO_9" tri_state
 			(at 100.33 62.23 0)
+			(uuid "feb3f6d3-4f94-404d-8d00-21d78bfae6e8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "feb3f6d3-4f94-404d-8d00-21d78bfae6e8")
 		)
 		(pin "IO_12" tri_state
 			(at 100.33 69.85 0)
+			(uuid "70eb7e5b-20db-4b17-a972-53e127dfb1f5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "70eb7e5b-20db-4b17-a972-53e127dfb1f5")
 		)
 		(pin "IO_14" tri_state
 			(at 100.33 74.93 0)
+			(uuid "74f8f843-3736-484f-8921-9e045cddcabe")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "74f8f843-3736-484f-8921-9e045cddcabe")
 		)
 		(pin "IO_10" tri_state
 			(at 100.33 64.77 0)
+			(uuid "fee47026-7316-4cba-85ad-02683c61b239")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "fee47026-7316-4cba-85ad-02683c61b239")
 		)
 		(pin "IO_13" tri_state
 			(at 100.33 72.39 0)
+			(uuid "a44c6135-31db-471a-936b-e0fb8d8b1c33")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a44c6135-31db-471a-936b-e0fb8d8b1c33")
 		)
 		(pin "IO_11" tri_state
 			(at 100.33 67.31 0)
+			(uuid "d6bd59a4-2530-44dc-a205-c608936fb200")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "d6bd59a4-2530-44dc-a205-c608936fb200")
 		)
 		(pin "IO_15" tri_state
 			(at 100.33 77.47 0)
+			(uuid "a356e1c6-b1b0-4cbc-be63-a5e436888140")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a356e1c6-b1b0-4cbc-be63-a5e436888140")
 		)
 		(pin "CONTROLLER_TX" output
 			(at 100.33 88.9 0)
+			(uuid "2117384a-7a01-4f33-a5ec-a52cbbcbee1e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "2117384a-7a01-4f33-a5ec-a52cbbcbee1e")
 		)
 		(pin "CONTROLLER_RX" input
 			(at 100.33 91.44 0)
+			(uuid "b3c210b5-a069-4e2e-8fe5-f64c0d30019c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "b3c210b5-a069-4e2e-8fe5-f64c0d30019c")
 		)
 		(instances
 			(project "16x Card Module"
@@ -366,4 +382,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
