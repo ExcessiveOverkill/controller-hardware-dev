@@ -3088,80 +3088,8 @@
 		(uuid "f8b4cc29-d1e1-4664-b6ed-51abde1b8469")
 	)
 	(no_connect
-		(at 328.93 279.4)
-		(uuid "286e9057-5e0e-492a-9532-fd27f361a1a6")
-	)
-	(no_connect
 		(at 328.93 228.6)
 		(uuid "2cefa3cd-7505-4c1f-bbe4-91f2458d9e84")
-	)
-	(no_connect
-		(at 328.93 175.26)
-		(uuid "380115b1-f7f0-4cc9-86f2-b33036fc290a")
-	)
-	(no_connect
-		(at 328.93 114.3)
-		(uuid "39a8669f-a4c1-4c1f-87d2-c88ac6d4c750")
-	)
-	(no_connect
-		(at 328.93 297.18)
-		(uuid "410d183e-820f-4cc5-8aa1-197b98b39f8e")
-	)
-	(no_connect
-		(at 328.93 299.72)
-		(uuid "4b83939a-1216-4165-b5ec-879e128fdd3a")
-	)
-	(no_connect
-		(at 328.93 170.18)
-		(uuid "60651543-790b-4401-b38a-e3c413f231ca")
-	)
-	(no_connect
-		(at 328.93 304.8)
-		(uuid "6650a8b0-f646-4fd9-9b46-508c90e9ed20")
-	)
-	(no_connect
-		(at 328.93 284.48)
-		(uuid "74242934-6dc2-4ee6-bd24-ca19b27d399c")
-	)
-	(no_connect
-		(at 328.93 121.92)
-		(uuid "74e4a3f1-8c20-491c-b2bd-ad1e9b278027")
-	)
-	(no_connect
-		(at 328.93 302.26)
-		(uuid "7b0e868a-5c28-4fe2-bac1-184ae0d468fe")
-	)
-	(no_connect
-		(at 328.93 127)
-		(uuid "7f50f22b-e6f9-4d6b-abe1-81a08f2ed120")
-	)
-	(no_connect
-		(at 328.93 106.68)
-		(uuid "8d95ec30-c739-45d2-bb5f-9a82c64d9a93")
-	)
-	(no_connect
-		(at 328.93 172.72)
-		(uuid "aacfb77e-4fb0-44fc-81a0-9838f96c7220")
-	)
-	(no_connect
-		(at 328.93 111.76)
-		(uuid "b44085eb-6513-4fb7-bf91-cf2575ce9007")
-	)
-	(no_connect
-		(at 328.93 281.94)
-		(uuid "bad74200-4f62-4f6f-9443-8cf0c7c50786")
-	)
-	(no_connect
-		(at 328.93 119.38)
-		(uuid "bb574d22-34b5-4874-b5aa-28658a48f9ff")
-	)
-	(no_connect
-		(at 328.93 129.54)
-		(uuid "c0b998b7-8b80-4686-b08d-d11d4308a3a9")
-	)
-	(no_connect
-		(at 328.93 132.08)
-		(uuid "c5ec498e-40b9-4b6a-a2bd-2576c8478cc7")
 	)
 	(wire
 		(pts
@@ -3215,16 +3143,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 180.34) (xy 331.47 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bc94a3a-a34e-43dc-83c1-7c7f472a7a7c")
-	)
-	(wire
-		(pts
 			(xy 328.93 134.62) (xy 331.47 134.62)
 		)
 		(stroke
@@ -3242,16 +3160,6 @@
 			(type default)
 		)
 		(uuid "0fa51506-1bdd-42e9-b53b-21b7ca88e46e")
-	)
-	(wire
-		(pts
-			(xy 328.93 160.02) (xy 331.47 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1072d883-a80d-4f23-abdb-1b4284f2a41b")
 	)
 	(wire
 		(pts
@@ -3295,16 +3203,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 276.86) (xy 331.47 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ff9bf0a-1c24-43ac-b112-7d51408492bc")
-	)
-	(wire
-		(pts
 			(xy 102.87 45.72) (xy 116.84 45.72)
 		)
 		(stroke
@@ -3312,16 +3210,6 @@
 			(type default)
 		)
 		(uuid "21940822-f41b-4401-8bdf-5e817d35d32a")
-	)
-	(wire
-		(pts
-			(xy 328.93 226.06) (xy 331.47 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "225e952a-b74d-4e92-a18f-c62172fbaceb")
 	)
 	(wire
 		(pts
@@ -3405,16 +3293,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 236.22) (xy 331.47 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3033f1dd-21d2-4502-9bc2-52490b8cbe8f")
-	)
-	(wire
-		(pts
 			(xy 328.93 104.14) (xy 331.47 104.14)
 		)
 		(stroke
@@ -3465,16 +3343,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 233.68) (xy 331.47 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40a8b777-425f-4051-8067-0bcb72bf1379")
-	)
-	(wire
-		(pts
 			(xy 247.65 116.84) (xy 257.81 116.84)
 		)
 		(stroke
@@ -3482,16 +3350,6 @@
 			(type default)
 		)
 		(uuid "486fa94f-f3a8-429a-8658-efe94cbe380c")
-	)
-	(wire
-		(pts
-			(xy 328.93 182.88) (xy 331.47 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49009f5d-1aac-4628-9271-13961c79df9f")
 	)
 	(wire
 		(pts
@@ -3545,16 +3403,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 231.14) (xy 331.47 231.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b0d2ae8-c021-4d5b-8bfa-62e81e8cd1d3")
-	)
-	(wire
-		(pts
 			(xy 162.56 45.72) (xy 173.99 45.72)
 		)
 		(stroke
@@ -3602,16 +3450,6 @@
 			(type default)
 		)
 		(uuid "69f0b8d7-5cc9-423c-b99d-54d04dc9c84b")
-	)
-	(wire
-		(pts
-			(xy 328.93 259.08) (xy 331.47 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6af7ae20-f245-4bbb-9ed2-101cc661fce9")
 	)
 	(wire
 		(pts
@@ -3725,16 +3563,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 185.42) (xy 331.47 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85b2950e-6203-448e-a479-b1f86920c1dd")
-	)
-	(wire
-		(pts
 			(xy 151.13 53.34) (xy 162.56 53.34)
 		)
 		(stroke
@@ -3815,36 +3643,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 241.3) (xy 331.47 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91121fd4-8600-4ddf-8065-09abd9f32a58")
-	)
-	(wire
-		(pts
-			(xy 328.93 248.92) (xy 331.47 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "970adc6c-f4ab-4fa5-bc34-94545aa550dd")
-	)
-	(wire
-		(pts
-			(xy 328.93 220.98) (xy 331.47 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "984c4417-dfe7-4df8-a103-9445aca76704")
-	)
-	(wire
-		(pts
 			(xy 328.93 238.76) (xy 331.47 238.76)
 		)
 		(stroke
@@ -3892,26 +3690,6 @@
 			(type default)
 		)
 		(uuid "a8659966-af19-4be3-974e-822c4e17f6ce")
-	)
-	(wire
-		(pts
-			(xy 328.93 223.52) (xy 331.47 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab8d1a76-88d0-475e-9378-bac5bb7c6d9f")
-	)
-	(wire
-		(pts
-			(xy 328.93 254) (xy 331.47 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abb1dc1a-5b99-46a0-95c3-c7fe31e58de9")
 	)
 	(wire
 		(pts
@@ -4145,16 +3923,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 246.38) (xy 331.47 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca2c60f6-6633-4ed2-8461-962337fecf7e")
-	)
-	(wire
-		(pts
 			(xy 247.65 119.38) (xy 247.65 121.92)
 		)
 		(stroke
@@ -4162,16 +3930,6 @@
 			(type default)
 		)
 		(uuid "cebf607a-d29b-46e4-95ac-0b106289f932")
-	)
-	(wire
-		(pts
-			(xy 328.93 251.46) (xy 331.47 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3750fb3-b3f0-4841-8c53-e05a5e14ef6c")
 	)
 	(wire
 		(pts
@@ -4282,16 +4040,6 @@
 			(type default)
 		)
 		(uuid "f473ebd9-de00-486c-ab5b-a8306559f647")
-	)
-	(wire
-		(pts
-			(xy 328.93 264.16) (xy 331.47 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8e83d35-35ce-487d-b758-4b8e1c03397a")
 	)
 	(wire
 		(pts
@@ -4413,61 +4161,6 @@
 		)
 		(uuid "ff6ed576-445b-434e-967e-be41a5fa3cb8")
 	)
-	(hierarchical_label "FPGA_PORT_3_PIN_3"
-		(shape output)
-		(at 331.47 223.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "018b109b-ea14-4429-ae9e-7ad8e6a2d230")
-	)
-	(hierarchical_label "FPGA_2"
-		(shape bidirectional)
-		(at 331.47 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "10158c2d-7ef1-4b14-995a-5f1024773a1a")
-	)
-	(hierarchical_label "FPGA_12"
-		(shape bidirectional)
-		(at 331.47 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "12b4d23b-812b-47f7-aa8d-b90e60f0c5e7")
-	)
-	(hierarchical_label "FPGA_PORT_6_PIN_1"
-		(shape output)
-		(at 331.47 248.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "195ce464-208a-4751-82f0-0b69c2162953")
-	)
-	(hierarchical_label "FPGA_PORT_3_PIN_0"
-		(shape bidirectional)
-		(at 331.47 220.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "265d447a-9ff6-4d62-b82c-1f7de3408062")
-	)
 	(hierarchical_label "JTAGENB"
 		(shape bidirectional)
 		(at 328.93 269.24 0)
@@ -4512,39 +4205,6 @@
 		)
 		(uuid "37cf5032-f6da-4cea-a2b1-82e8e71a9e31")
 	)
-	(hierarchical_label "FPGA_PORT_8_PIN_2"
-		(shape bidirectional)
-		(at 331.47 259.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "434198ae-1630-41b3-9c69-7301fef91dd6")
-	)
-	(hierarchical_label "FPGA_PORT_6_PIN_0"
-		(shape bidirectional)
-		(at 331.47 243.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4978655b-95e0-4505-a905-28fa2d726759")
-	)
-	(hierarchical_label "FPGA_PORT_7_PIN_0"
-		(shape bidirectional)
-		(at 331.47 251.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4dd2bfd6-05c0-4d5d-8be6-b2a5ddd26b8c")
-	)
 	(hierarchical_label "SN"
 		(shape input)
 		(at 328.93 198.12 0)
@@ -4555,83 +4215,6 @@
 			(justify left)
 		)
 		(uuid "5080c4f8-c10c-458d-9d71-5d0edc5c4bca")
-	)
-	(hierarchical_label "FPGA_PORT_5_PIN_2"
-		(shape bidirectional)
-		(at 331.47 233.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "51fc193d-4c57-4db0-ad79-a2d217fd6481")
-	)
-	(hierarchical_label "FPGA_PORT_8_PIN_3"
-		(shape output)
-		(at 331.47 254 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53f937ea-14f2-401d-bc7b-d9a8b5876234")
-	)
-	(hierarchical_label "FPGA_6"
-		(shape bidirectional)
-		(at 331.47 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "599f9a1f-f5b8-4600-93bb-6dfe2ce5a632")
-	)
-	(hierarchical_label "FPGA_PORT_2_PIN_1"
-		(shape output)
-		(at 331.47 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "59a73c3d-ef59-4e4a-a703-15a1d4c4351a")
-	)
-	(hierarchical_label "FPGA_PORT_8_PIN_1"
-		(shape output)
-		(at 331.47 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5e34473c-785f-4d54-b03c-2ceff2772a26")
-	)
-	(hierarchical_label "FPGA_PORT_2_PIN_0"
-		(shape bidirectional)
-		(at 331.47 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5eb67d8f-90ad-4eec-9542-ff19975bcbba")
-	)
-	(hierarchical_label "FPGA_15"
-		(shape bidirectional)
-		(at 331.47 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "613aeddd-09a3-4c8c-a68a-7bf430d554cd")
 	)
 	(hierarchical_label "INITN"
 		(shape bidirectional)
@@ -4644,39 +4227,6 @@
 		)
 		(uuid "635518cd-03a6-4b63-9b88-9ffc76668c98")
 	)
-	(hierarchical_label "FPGA_1"
-		(shape bidirectional)
-		(at 331.47 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "695ead91-fada-4971-8f48-dd41e0d36d1a")
-	)
-	(hierarchical_label "FPGA_PORT_5_PIN_1"
-		(shape output)
-		(at 331.47 231.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c6b045f-af85-4046-a3a2-489705f2fb63")
-	)
-	(hierarchical_label "FPGA_PORT_5_PIN_0"
-		(shape bidirectional)
-		(at 331.47 241.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "73642aae-abe2-49e1-95e0-5b26aea740a8")
-	)
 	(hierarchical_label "CCLK"
 		(shape input)
 		(at 328.93 162.56 0)
@@ -4687,116 +4237,6 @@
 			(justify left)
 		)
 		(uuid "7628d406-d972-44c3-a13e-f9f3ba275d5f")
-	)
-	(hierarchical_label "FPGA_4"
-		(shape bidirectional)
-		(at 331.47 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "85b13cc2-b1ad-41de-ad76-8e8185be766a")
-	)
-	(hierarchical_label "FPGA_7"
-		(shape bidirectional)
-		(at 331.47 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8a5d5be4-cd1e-4ee1-9158-49367fdc3481")
-	)
-	(hierarchical_label "FPGA_PORT_4_PIN_0"
-		(shape bidirectional)
-		(at 331.47 210.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8bd6b63e-173b-4654-8b80-7ec9fbb2ec6b")
-	)
-	(hierarchical_label "FPGA_PORT_6_PIN_2"
-		(shape bidirectional)
-		(at 331.47 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8cf65a84-5ea4-4bd3-8442-e8cd7248b567")
-	)
-	(hierarchical_label "FPGA_8"
-		(shape bidirectional)
-		(at 331.47 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "90444f8d-3c0e-4c65-909c-ce14bb8763eb")
-	)
-	(hierarchical_label "FPGA_9"
-		(shape bidirectional)
-		(at 331.47 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9132c653-135d-47e0-aaf1-f7113dd3a860")
-	)
-	(hierarchical_label "FPGA_14"
-		(shape bidirectional)
-		(at 331.47 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "938e17a6-f43c-4c14-8a42-d2c65b07e185")
-	)
-	(hierarchical_label "FPGA_PORT_2_PIN_3"
-		(shape output)
-		(at 331.47 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "94e58b43-5439-4f90-bbe4-05a11bcbacb9")
-	)
-	(hierarchical_label "FPGA_13"
-		(shape bidirectional)
-		(at 331.47 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "95657fe5-ff00-43e5-9b56-d10557791086")
-	)
-	(hierarchical_label "FPGA_PORT_2_PIN_2"
-		(shape bidirectional)
-		(at 331.47 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "96dd5a48-17d1-4b73-9175-87526a46ced5")
 	)
 	(hierarchical_label "INITN"
 		(shape bidirectional)
@@ -4809,17 +4249,6 @@
 		)
 		(uuid "99c9f2ab-b95d-48e4-83cb-c251234a4f87")
 	)
-	(hierarchical_label "FPGA_PORT_1_PIN_3"
-		(shape output)
-		(at 331.47 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a231d182-b62f-4d0a-9a2a-7064905044f7")
-	)
 	(hierarchical_label "SN"
 		(shape input)
 		(at 26.67 85.09 0)
@@ -4830,138 +4259,6 @@
 			(justify left)
 		)
 		(uuid "a9131f5c-7f3c-4e1e-9c77-fca420015ed8")
-	)
-	(hierarchical_label "FPGA_PORT_5_PIN_3"
-		(shape output)
-		(at 331.47 238.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "adaf743e-a1bf-44ea-bbf9-c59426ae33a2")
-	)
-	(hierarchical_label "FPGA_5"
-		(shape bidirectional)
-		(at 331.47 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "af484265-ea72-4a57-ad57-8ac772da5042")
-	)
-	(hierarchical_label "FPGA_PORT_3_PIN_1"
-		(shape output)
-		(at 331.47 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b2ec9015-5eae-4a55-8e3f-e178047e230d")
-	)
-	(hierarchical_label "FPGA_PORT_7_PIN_1"
-		(shape output)
-		(at 331.47 236.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b8c4377f-c370-4030-a99a-ad2e00eac9ca")
-	)
-	(hierarchical_label "FPGA_PORT_4_PIN_2"
-		(shape bidirectional)
-		(at 331.47 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ba2d954e-8c5f-406b-b430-23596167eb8d")
-	)
-	(hierarchical_label "FPGA_11"
-		(shape bidirectional)
-		(at 331.47 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bde335d8-4a5d-4c82-a970-c6dbb2779f49")
-	)
-	(hierarchical_label "FPGA_PORT_1_PIN_0"
-		(shape bidirectional)
-		(at 331.47 208.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bea88626-9875-498c-b9d1-7674a9642bfc")
-	)
-	(hierarchical_label "FPGA_PORT_4_PIN_1"
-		(shape output)
-		(at 331.47 213.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c5eed86c-479c-4309-8147-d2168571ab57")
-	)
-	(hierarchical_label "FPGA_PORT_1_PIN_2"
-		(shape bidirectional)
-		(at 331.47 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cbfac5db-0913-42d9-bf2d-c2fdf62872fd")
-	)
-	(hierarchical_label "FPGA_PORT_1_PIN_1"
-		(shape output)
-		(at 331.47 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d0a65c83-574a-46e0-bc1c-e958893245a5")
-	)
-	(hierarchical_label "FPGA_10"
-		(shape bidirectional)
-		(at 331.47 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d224b95f-0de0-4650-b12c-4bcbf510de16")
-	)
-	(hierarchical_label "FPGA_PORT_4_PIN_3"
-		(shape output)
-		(at 331.47 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dd4c0d0c-7beb-48dd-ac00-6fc56a59f021")
 	)
 	(hierarchical_label "CLOCK_IN"
 		(shape input)
@@ -4974,50 +4271,6 @@
 		)
 		(uuid "dff13588-b677-4f90-8316-589b6a58d72f")
 	)
-	(hierarchical_label "FPGA_PORT_7_PIN_2"
-		(shape bidirectional)
-		(at 331.47 276.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e0b781e7-e63e-41b3-b11e-83c299027862")
-	)
-	(hierarchical_label "FPGA_PORT_3_PIN_2"
-		(shape bidirectional)
-		(at 331.47 218.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e4034e05-e31d-413d-977e-6e75b3fa2872")
-	)
-	(hierarchical_label "FPGA_PORT_7_PIN_3"
-		(shape output)
-		(at 331.47 264.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e79efdba-e284-4341-bcce-aad7a17cdc89")
-	)
-	(hierarchical_label "FPGA_PORT_8_PIN_0"
-		(shape bidirectional)
-		(at 331.47 271.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ec13df8d-30db-4125-b7a7-ec55df520842")
-	)
 	(hierarchical_label "SPISI"
 		(shape input)
 		(at 328.93 200.66 0)
@@ -5028,39 +4281,6 @@
 			(justify left)
 		)
 		(uuid "ec48c542-622c-454b-ab1c-0f37e9c68efb")
-	)
-	(hierarchical_label "FPGA_3"
-		(shape bidirectional)
-		(at 331.47 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ed7e461f-dbb8-48af-a8c7-1742dca2f2b4")
-	)
-	(hierarchical_label "FPGA_0"
-		(shape bidirectional)
-		(at 331.47 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f8905829-6719-405e-9bf6-4f54d6a76710")
-	)
-	(hierarchical_label "FPGA_PORT_6_PIN_3"
-		(shape output)
-		(at 331.47 226.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fea54af7-60bc-4359-b8a4-650073a3c27d")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7974,5 +7194,785 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "FPGA_14"
+		(shape bidirectional)
+		(at 331.47 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "153a6e59-6998-4fdc-8e60-fe26d9687583")
+	)
+	(hierarchical_label "FPGA_9"
+		(shape bidirectional)
+		(at 331.47 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b295bc0-22cb-46aa-b444-e8ba96c23d1f")
+	)
+	(hierarchical_label "FPGA_12"
+		(shape bidirectional)
+		(at 331.47 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbe6a0d6-123e-4ed7-80cf-baf968dbbec4")
+	)
+	(wire
+		(pts
+			(xy 328.93 111.76) (xy 331.47 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff5d632-d6e2-4223-8744-92d2c7418d4f")
+	)
+	(hierarchical_label "FPGA_13"
+		(shape bidirectional)
+		(at 331.47 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "274a879d-a034-46aa-ab5f-05b429f91ef8")
+	)
+	(wire
+		(pts
+			(xy 328.93 114.3) (xy 331.47 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1bfd0b4-ad8d-4f68-8630-d2a607c75043")
+	)
+	(hierarchical_label "FPGA_15"
+		(shape bidirectional)
+		(at 331.47 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9d8656e-c8b5-4b96-aa4b-da846cc405d8")
+	)
+	(hierarchical_label "FPGA_PORT_2_PIN_2"
+		(shape bidirectional)
+		(at 331.47 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "880ac75b-9ad8-4bdc-a918-eb770685fb61")
+	)
+	(hierarchical_label "FPGA_PORT_3_PIN_2"
+		(shape bidirectional)
+		(at 331.47 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "18af8b84-2726-45f9-8cce-e0f5c54517a2")
+	)
+	(wire
+		(pts
+			(xy 328.93 127) (xy 331.47 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5772f9-4e44-4757-a9a4-26f6adca78b8")
+	)
+	(hierarchical_label "FPGA_PORT_1_PIN_0"
+		(shape bidirectional)
+		(at 331.47 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f228e471-b14e-4057-83a0-e5cb5dcf6cca")
+	)
+	(wire
+		(pts
+			(xy 328.93 129.54) (xy 331.47 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20efa144-2a6f-4ade-abe1-fab8bef5537e")
+	)
+	(hierarchical_label "FPGA_PORT_2_PIN_1"
+		(shape output)
+		(at 331.47 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fac2de5-ac83-427b-b7dc-cee448360908")
+	)
+	(wire
+		(pts
+			(xy 328.93 132.08) (xy 331.47 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f00d5c8-51a6-4a86-8c96-49db82e640be")
+	)
+	(hierarchical_label "FPGA_PORT_2_PIN_0"
+		(shape bidirectional)
+		(at 331.47 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da2a49b2-d1a1-4409-9d80-82ec818fd4a1")
+	)
+	(hierarchical_label "FPGA_PORT_1_PIN_2"
+		(shape bidirectional)
+		(at 331.47 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c96b955b-978a-45b7-b8e6-57a58ee037af")
+	)
+	(hierarchical_label "FPGA_PORT_4_PIN_3"
+		(shape output)
+		(at 331.47 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "46c9f80d-622e-4291-8bd7-49141d468d7b")
+	)
+	(hierarchical_label "FPGA_PORT_4_PIN_1"
+		(shape output)
+		(at 331.47 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbf13826-45b7-4f48-9a33-1e07cd351b78")
+	)
+	(hierarchical_label "FPGA_PORT_1_PIN_3"
+		(shape output)
+		(at 331.47 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7295d26-dff9-4fbb-b106-e6f718df3eda")
+	)
+	(hierarchical_label "FPGA_PORT_5_PIN_2"
+		(shape bidirectional)
+		(at 331.47 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b30639d0-518c-43f6-9e19-6e6058f06adc")
+	)
+	(hierarchical_label "FPGA_PORT_5_PIN_3"
+		(shape output)
+		(at 331.47 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7e52898-3767-44d7-85f2-583885e23e1b")
+	)
+	(no_connect
+		(at 328.93 160.02)
+		(uuid "d1707b13-4223-47ec-97ac-0ae11cc3cf22")
+	)
+	(wire
+		(pts
+			(xy 328.93 172.72) (xy 331.47 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def75e39-977d-4c88-ba62-5329a2ee99f0")
+	)
+	(hierarchical_label "FPGA_PORT_3_PIN_0"
+		(shape bidirectional)
+		(at 331.47 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "380adbc9-2762-4e2d-a915-df80012d6fdc")
+	)
+	(wire
+		(pts
+			(xy 328.93 175.26) (xy 331.47 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d225a6fd-9061-47b2-a4ce-4cfa437a31f0")
+	)
+	(hierarchical_label "FPGA_PORT_5_PIN_1"
+		(shape output)
+		(at 331.47 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3fddedf1-5c94-403b-95c0-b0abbbab4798")
+	)
+	(no_connect
+		(at 328.93 182.88)
+		(uuid "dc915ef7-fd1d-4874-ac3d-bd5f747b983c")
+	)
+	(no_connect
+		(at 328.93 185.42)
+		(uuid "7bfbb41d-d1e3-43cf-bc29-f47ab3710d2a")
+	)
+	(hierarchical_label "FPGA_PORT_6_PIN_0"
+		(shape bidirectional)
+		(at 331.47 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ebe38d72-0ec7-454b-82ec-a74eb11f68d3")
+	)
+	(hierarchical_label "FPGA_PORT_6_PIN_1"
+		(shape output)
+		(at 331.47 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d899891-5402-474c-a6ad-a30b540f4d59")
+	)
+	(hierarchical_label "FPGA_PORT_6_PIN_2"
+		(shape bidirectional)
+		(at 331.47 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c52274d1-76e6-40f1-9a29-a76973c018c5")
+	)
+	(hierarchical_label "FPGA_PORT_6_PIN_3"
+		(shape output)
+		(at 331.47 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2fe062df-ca6f-43a9-973a-375c7fa03622")
+	)
+	(hierarchical_label "FPGA_PORT_7_PIN_1"
+		(shape output)
+		(at 331.47 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d8a8a792-7074-4d31-b063-e9518bcfaafb")
+	)
+	(hierarchical_label "FPGA_PORT_7_PIN_0"
+		(shape bidirectional)
+		(at 331.47 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d98e9451-30b2-4302-b2fd-8f253029482f")
+	)
+	(hierarchical_label "FPGA_PORT_8_PIN_1"
+		(shape output)
+		(at 331.47 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53511d9d-1e18-4900-88b6-fd9274c3a81c")
+	)
+	(hierarchical_label "FPGA_PORT_8_PIN_0"
+		(shape bidirectional)
+		(at 331.47 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2fc64c2f-3570-4e20-8bf9-dae74358017f")
+	)
+	(hierarchical_label "FPGA_PORT_8_PIN_3"
+		(shape output)
+		(at 331.47 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee9fb43d-b8c2-4b63-9d79-2ce3a840db7c")
+	)
+	(hierarchical_label "FPGA_PORT_8_PIN_2"
+		(shape bidirectional)
+		(at 331.47 218.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "797da9dc-1259-4acd-a325-f803a5ca7b62")
+	)
+	(no_connect
+		(at 328.93 220.98)
+		(uuid "71749f6d-05c7-42a9-b59e-528e47c1e8bd")
+	)
+	(no_connect
+		(at 328.93 223.52)
+		(uuid "3ae25a86-5ae7-4c1d-96a2-74ed202cc6ca")
+	)
+	(no_connect
+		(at 328.93 231.14)
+		(uuid "034f90e2-ca93-469c-9351-b44633482107")
+	)
+	(no_connect
+		(at 328.93 233.68)
+		(uuid "c87bd6c4-fda3-4cf5-9a4f-ef06407c7eaa")
+	)
+	(no_connect
+		(at 328.93 236.22)
+		(uuid "1291e38e-9040-49f8-a4f6-97991e073e31")
+	)
+	(hierarchical_label "FPGA_PORT_7_PIN_3"
+		(shape output)
+		(at 331.47 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25ee66be-1898-4722-93b2-21fbd23596d8")
+	)
+	(no_connect
+		(at 328.93 241.3)
+		(uuid "3c3437dd-3562-4e2d-a07a-83fa18ad86bb")
+	)
+	(hierarchical_label "FPGA_PORT_7_PIN_2"
+		(shape bidirectional)
+		(at 331.47 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83491dd7-77bd-4b6d-98ba-8c5c2e0f6eac")
+	)
+	(no_connect
+		(at 328.93 246.38)
+		(uuid "62170186-45a0-4069-8684-8a084b408d8f")
+	)
+	(no_connect
+		(at 328.93 248.92)
+		(uuid "272544f6-12bc-44c0-a8e8-cc3e42068ae3")
+	)
+	(no_connect
+		(at 328.93 251.46)
+		(uuid "f1aaab5a-d85e-4f9f-83a1-d7781239c4c4")
+	)
+	(no_connect
+		(at 328.93 254)
+		(uuid "c5a08e18-03d7-4910-8bcd-82e3c04c6d4c")
+	)
+	(no_connect
+		(at 328.93 264.16)
+		(uuid "eef9cc84-723f-4043-a3a5-20b0f8dc8ead")
+	)
+	(hierarchical_label "FPGA_1"
+		(shape bidirectional)
+		(at 331.47 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c48c1f6d-efca-493e-ab7b-d84c4b0bc05e")
+	)
+	(hierarchical_label "FPGA_0"
+		(shape bidirectional)
+		(at 331.47 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b07014d-111d-43d7-8701-efddf1f1334d")
+	)
+	(wire
+		(pts
+			(xy 328.93 297.18) (xy 331.47 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b46b94b2-1905-4ac4-b877-e4dcfecd0e37")
+	)
+	(hierarchical_label "FPGA_8"
+		(shape bidirectional)
+		(at 331.47 297.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a27195d6-148b-4741-bc1a-16d22c3364ba")
+	)
+	(wire
+		(pts
+			(xy 328.93 299.72) (xy 331.47 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82e52f0f-5652-49c3-8ff1-53b1bbb33789")
+	)
+	(hierarchical_label "FPGA_7"
+		(shape bidirectional)
+		(at 331.47 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a908f9c-9929-41f6-96dd-ca39daedebab")
+	)
+	(wire
+		(pts
+			(xy 328.93 302.26) (xy 331.47 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09ccc6aa-ab1b-4959-82ae-055b965de29e")
+	)
+	(hierarchical_label "FPGA_5"
+		(shape bidirectional)
+		(at 331.47 302.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ddc5ef7f-9ab7-413e-96ca-f530d690bb39")
+	)
+	(wire
+		(pts
+			(xy 328.93 304.8) (xy 331.47 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647ca9b1-b9cb-4a51-a14e-a292217f1cab")
+	)
+	(hierarchical_label "FPGA_6"
+		(shape bidirectional)
+		(at 331.47 304.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f2426a6-9214-4bec-8433-47776be8c655")
+	)
+	(hierarchical_label "FPGA_10"
+		(shape bidirectional)
+		(at 331.47 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a89fd81-d3c0-46e3-9f14-11ae68f7a150")
+	)
+	(wire
+		(pts
+			(xy 328.93 106.68) (xy 331.47 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2842c85-4668-4079-9aed-49986c75e448")
+	)
+	(hierarchical_label "FPGA_11"
+		(shape bidirectional)
+		(at 331.47 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66984224-75c6-4a7e-95c3-7a37e8087934")
+	)
+	(wire
+		(pts
+			(xy 328.93 119.38) (xy 331.47 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f3c2657-24d8-40fb-a92a-4b71a38c0b93")
+	)
+	(hierarchical_label "FPGA_PORT_2_PIN_3"
+		(shape output)
+		(at 331.47 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "136cd4bf-7753-4fe1-9c8a-4f6ab07c1610")
+	)
+	(wire
+		(pts
+			(xy 328.93 121.92) (xy 331.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d83e1ced-9cf7-4bc3-af84-cffdf583bff8")
+	)
+	(hierarchical_label "FPGA_PORT_3_PIN_3"
+		(shape output)
+		(at 331.47 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a0e6514e-8c47-4bb8-be26-d969179c74ce")
+	)
+	(hierarchical_label "FPGA_PORT_4_PIN_2"
+		(shape bidirectional)
+		(at 331.47 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00ae5c27-b47f-438e-a87d-fd7384ef2960")
+	)
+	(hierarchical_label "FPGA_PORT_4_PIN_0"
+		(shape bidirectional)
+		(at 331.47 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "074c8043-5b9f-42aa-be12-b56da0b84686")
+	)
+	(hierarchical_label "FPGA_PORT_1_PIN_1"
+		(shape output)
+		(at 331.47 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea89aaaf-e707-4223-b3f2-2b11f74f07da")
+	)
+	(wire
+		(pts
+			(xy 328.93 170.18) (xy 331.47 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "176751bc-520c-4f1a-a786-044e6345b8e1")
+	)
+	(hierarchical_label "FPGA_PORT_3_PIN_1"
+		(shape output)
+		(at 331.47 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6aa70395-ba67-43a5-bea7-56f9e1e2412c")
+	)
+	(hierarchical_label "FPGA_PORT_5_PIN_0"
+		(shape bidirectional)
+		(at 331.47 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "38d33ec3-1a00-4470-b9c8-c9b11cf5a498")
+	)
+	(no_connect
+		(at 328.93 180.34)
+		(uuid "e3af69cb-c013-4a3c-9fa3-b102b182344f")
+	)
+	(no_connect
+		(at 328.93 226.06)
+		(uuid "b5c1e22a-e530-48cb-b008-566f0ecafc5b")
+	)
+	(no_connect
+		(at 328.93 259.08)
+		(uuid "8b422b92-46b6-41fc-ba68-a61cf95544b7")
+	)
+	(no_connect
+		(at 328.93 276.86)
+		(uuid "78a3b208-6e8d-44ab-82ec-09131a46e364")
+	)
+	(wire
+		(pts
+			(xy 328.93 279.4) (xy 331.47 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135ff1ab-59ee-418d-b1a2-825ece69e0f0")
+	)
+	(hierarchical_label "FPGA_2"
+		(shape bidirectional)
+		(at 331.47 279.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57441a64-249f-48d9-ac39-4da9f2a2e189")
+	)
+	(wire
+		(pts
+			(xy 328.93 281.94) (xy 331.47 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed067261-dd3a-4bdd-b824-bf7ec1917e48")
+	)
+	(hierarchical_label "FPGA_3"
+		(shape bidirectional)
+		(at 331.47 281.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f4cb9c8-e483-4bfb-9237-4b32aba9b33a")
+	)
+	(wire
+		(pts
+			(xy 328.93 284.48) (xy 331.47 284.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54e5f0c7-1a15-4980-b312-ce6fad2977a0")
+	)
+	(hierarchical_label "FPGA_4"
+		(shape bidirectional)
+		(at 331.47 284.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4bd5af08-d3c7-42f4-bb3d-6e3b5220e1b9")
 	)
 )
