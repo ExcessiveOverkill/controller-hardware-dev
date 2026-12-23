@@ -14705,6 +14705,12 @@
 		(uuid "efa30e68-3832-4ccc-a22b-91b583982078")
 	)
 	(junction
+		(at 285.75 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f22a4cbc-8fd6-49f3-b13f-f9779c040606")
+	)
+	(junction
 		(at 439.42 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14982,16 +14988,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 140.97) (xy 100.33 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03b1d423-d300-4256-8d61-30fe2cc6edbe")
-	)
-	(wire
-		(pts
 			(xy 149.86 100.33) (xy 163.83 100.33)
 		)
 		(stroke
@@ -15152,6 +15148,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 118.11) (xy 285.75 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0721c5de-099b-421e-9e51-82728f5a8393")
+	)
+	(wire
+		(pts
 			(xy 439.42 48.26) (xy 439.42 50.8)
 		)
 		(stroke
@@ -15179,6 +15185,16 @@
 			(type default)
 		)
 		(uuid "07cc678a-fec7-40d6-8d5f-28ff43b59595")
+	)
+	(wire
+		(pts
+			(xy 285.75 125.73) (xy 278.13 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07f65a7d-9db8-4185-91d3-7fb68b00ab5e")
 	)
 	(wire
 		(pts
@@ -15669,6 +15685,16 @@
 			(type default)
 		)
 		(uuid "19994e16-1afd-48dc-b491-9d1a1d8524a9")
+	)
+	(wire
+		(pts
+			(xy 97.79 138.43) (xy 97.79 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d1a19e-a0d0-41df-b14f-a629260a08a4")
 	)
 	(wire
 		(pts
@@ -16642,6 +16668,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 128.27) (xy 285.75 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a1aa4c-aa30-4c72-8b5c-0a235896db1c")
+	)
+	(wire
+		(pts
 			(xy 231.14 247.65) (xy 246.38 247.65)
 		)
 		(stroke
@@ -17132,6 +17168,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 130.81) (xy 278.13 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "442d82c6-d26c-4319-8d86-41332bea4c26")
+	)
+	(wire
+		(pts
 			(xy 491.49 265.43) (xy 491.49 260.35)
 		)
 		(stroke
@@ -17319,6 +17365,16 @@
 			(type default)
 		)
 		(uuid "4a9136e1-32df-4b39-b7aa-45c949c0e21b")
+	)
+	(wire
+		(pts
+			(xy 97.79 140.97) (xy 87.63 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a989482-717e-4323-a58e-239a8d24ad3b")
 	)
 	(wire
 		(pts
@@ -19492,6 +19548,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 138.43) (xy 285.75 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aecb38f-fd92-44d1-81e4-6546b95fb7d6")
+	)
+	(wire
+		(pts
 			(xy 67.31 313.69) (xy 67.31 311.15)
 		)
 		(stroke
@@ -19739,6 +19805,16 @@
 			(type default)
 		)
 		(uuid "94ebfb70-0c93-41ef-9b8e-feaa281a795d")
+	)
+	(wire
+		(pts
+			(xy 109.22 138.43) (xy 97.79 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "951467e4-49fd-4565-b47d-a1f175257cd8")
 	)
 	(wire
 		(pts
@@ -20189,6 +20265,16 @@
 			(type default)
 		)
 		(uuid "a275d6bb-9734-4c25-b5ff-b4311f37571d")
+	)
+	(wire
+		(pts
+			(xy 278.13 133.35) (xy 288.29 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2a2a717-e41d-4b8f-ad70-6c6148096106")
 	)
 	(wire
 		(pts
@@ -21109,6 +21195,16 @@
 			(type default)
 		)
 		(uuid "c09fb63d-c845-4c2e-a491-1742bc00b3d7")
+	)
+	(wire
+		(pts
+			(xy 285.75 128.27) (xy 285.75 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c42dfd-644c-4c20-ba4e-d4115091eb14")
 	)
 	(wire
 		(pts
@@ -23040,6 +23136,16 @@
 		)
 		(uuid "2cccc6df-37c8-4769-82c5-bdbd8f5b025c")
 	)
+	(label "LED_FRONT_PANEL_DATA"
+		(at 109.22 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f8f20ab-787a-4c59-94f1-d41a0079dfa8")
+	)
 	(label "24V_V_SENSE"
 		(at 226.06 189.23 0)
 		(effects
@@ -23119,6 +23225,16 @@
 			(justify left bottom)
 		)
 		(uuid "4f9af000-24a7-41f1-b25a-a6c69ce0ba39")
+	)
+	(label "NRST"
+		(at 419.1 369.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "641e6307-9393-4a93-825b-f649327ba763")
 	)
 	(label "24V_I_SENSE"
 		(at 179.07 191.77 0)
@@ -23209,6 +23325,16 @@
 			(justify left bottom)
 		)
 		(uuid "931452f0-ef70-46c4-97c4-aa9e8e8217e9")
+	)
+	(label "LED_FRONT_PANEL_DATA"
+		(at 288.29 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ee91e48-fb19-492c-ae78-2e9085f12256")
 	)
 	(label "3.3V_I_SENSE"
 		(at 213.36 378.46 0)
@@ -37041,6 +37167,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 285.75 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d06f33a-d63e-42a2-8181-0681033ff7b0")
+		(property "Reference" "#PWR019"
+			(at 285.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 285.75 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 285.75 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 285.75 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b592ba31-ca6d-4d04-b012-2de2744e1d81")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 194.31 302.26 0)
 		(unit 1)
 		(body_style 1)
@@ -42458,6 +42662,220 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 419.1 373.38 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b4a2af2-3a3f-474b-98a9-1804e7b62c1c")
+		(property "Reference" "C43"
+			(at 415.925 372.491 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ".1uf"
+			(at 415.798 374.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 418.1348 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CC0402KRX5R9BB104"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105882"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.003"
+			(at 419.1 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "678f2cb0-f373-4028-9ea2-de273596f937")
+		)
+		(pin "2"
+			(uuid "365330f8-73e0-4492-9bb3-d7cd29bc6ade")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 419.1 377.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ba08f26-6c60-48b4-884d-8c48252b5b92")
+		(property "Reference" "#PWR083"
+			(at 419.1 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 419.1 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 419.1 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 419.1 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 419.1 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37d594eb-50e5-4096-ad62-fa488fc11350")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 326.39 335.28 90)
 		(unit 1)
 		(body_style 1)
@@ -43970,6 +44388,92 @@
 			(project "Modular MiYR interface"
 				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 273.05 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8aaca98a-6aa8-4942-b416-7b5fb2c3400e")
+		(property "Reference" "J8"
+			(at 273.685 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PANEL LEDS"
+			(at 273.685 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:HC-1.25-4PLT"
+			(at 273.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 273.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b91c57f-9946-433f-8887-f1ea75e5b500")
+		)
+		(pin "3"
+			(uuid "51d949c6-458c-4113-b129-daa44c43d8d9")
+		)
+		(pin "4"
+			(uuid "32a77494-9d9c-4404-baff-e92bcf79c17a")
+		)
+		(pin "1"
+			(uuid "df4b4a9f-9cfc-4521-a595-b483f3bae256")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -48151,6 +48655,84 @@
 			(project "Modular MiYR interface"
 				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 285.75 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc806d26-b6ca-4548-be24-fef33a81b2c4")
+		(property "Reference" "#PWR010"
+			(at 285.75 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_ZYNQ"
+			(at 285.75 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 285.75 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 285.75 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d67f9af-4f59-41dd-85eb-7cd0f7b8a405")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
