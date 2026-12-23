@@ -1,0 +1,4217 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\voids\\Documents\\GitHub\\controller-hardware-dev\\KiCad\\Mezzanine Backplane\\Mezzanine Backplane.kicad_sch")
+		(date "2026-12-22T22:58:15")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Mezzanine Backplane.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "J1")
+			(value "BB0500220F-1002C-001")
+			(footprint "footprints:BB0500220F-1002C-001")
+			(description "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			(fields
+				(field
+					(name "LCSC#") "C42421167")
+				(field
+					(name "Manufacturer") "ZGWD")
+				(field
+					(name "Part Number") "BB0500220F-1002C-001")
+				(field
+					(name "Footprint") "footprints:BB0500220F-1002C-001")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Conn_02x50_Row_Letter_First")
+				(description "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			)
+			(property
+				(name "LCSC#")
+				(value "C42421167")
+			)
+			(property
+				(name "Manufacturer")
+				(value "ZGWD")
+			)
+			(property
+				(name "Part Number")
+				(value "BB0500220F-1002C-001")
+			)
+			(property
+				(name "Sheetname")
+				(value "Mezzanine Backplane")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mezzanine Backplane.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a8219d0f-a560-457c-a867-f4f48ebb3a6b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "A3")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "A10")
+						)
+						(pin
+							(num "A11")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "A13")
+						)
+						(pin
+							(num "A14")
+						)
+						(pin
+							(num "A15")
+						)
+						(pin
+							(num "A16")
+						)
+						(pin
+							(num "A17")
+						)
+						(pin
+							(num "A18")
+						)
+						(pin
+							(num "A19")
+						)
+						(pin
+							(num "A20")
+						)
+						(pin
+							(num "A21")
+						)
+						(pin
+							(num "A22")
+						)
+						(pin
+							(num "A23")
+						)
+						(pin
+							(num "A24")
+						)
+						(pin
+							(num "A25")
+						)
+						(pin
+							(num "A26")
+						)
+						(pin
+							(num "A27")
+						)
+						(pin
+							(num "A28")
+						)
+						(pin
+							(num "A29")
+						)
+						(pin
+							(num "A30")
+						)
+						(pin
+							(num "A31")
+						)
+						(pin
+							(num "A32")
+						)
+						(pin
+							(num "A33")
+						)
+						(pin
+							(num "A34")
+						)
+						(pin
+							(num "A35")
+						)
+						(pin
+							(num "A36")
+						)
+						(pin
+							(num "A37")
+						)
+						(pin
+							(num "A38")
+						)
+						(pin
+							(num "A39")
+						)
+						(pin
+							(num "A40")
+						)
+						(pin
+							(num "A41")
+						)
+						(pin
+							(num "A42")
+						)
+						(pin
+							(num "A43")
+						)
+						(pin
+							(num "A44")
+						)
+						(pin
+							(num "A45")
+						)
+						(pin
+							(num "A46")
+						)
+						(pin
+							(num "A47")
+						)
+						(pin
+							(num "A48")
+						)
+						(pin
+							(num "A49")
+						)
+						(pin
+							(num "A50")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B2")
+						)
+						(pin
+							(num "B3")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "B10")
+						)
+						(pin
+							(num "B11")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "B13")
+						)
+						(pin
+							(num "B14")
+						)
+						(pin
+							(num "B15")
+						)
+						(pin
+							(num "B16")
+						)
+						(pin
+							(num "B17")
+						)
+						(pin
+							(num "B18")
+						)
+						(pin
+							(num "B19")
+						)
+						(pin
+							(num "B20")
+						)
+						(pin
+							(num "B21")
+						)
+						(pin
+							(num "B22")
+						)
+						(pin
+							(num "B23")
+						)
+						(pin
+							(num "B24")
+						)
+						(pin
+							(num "B25")
+						)
+						(pin
+							(num "B26")
+						)
+						(pin
+							(num "B27")
+						)
+						(pin
+							(num "B28")
+						)
+						(pin
+							(num "B29")
+						)
+						(pin
+							(num "B30")
+						)
+						(pin
+							(num "B31")
+						)
+						(pin
+							(num "B32")
+						)
+						(pin
+							(num "B33")
+						)
+						(pin
+							(num "B34")
+						)
+						(pin
+							(num "B35")
+						)
+						(pin
+							(num "B36")
+						)
+						(pin
+							(num "B37")
+						)
+						(pin
+							(num "B38")
+						)
+						(pin
+							(num "B39")
+						)
+						(pin
+							(num "B40")
+						)
+						(pin
+							(num "B41")
+						)
+						(pin
+							(num "B42")
+						)
+						(pin
+							(num "B43")
+						)
+						(pin
+							(num "B44")
+						)
+						(pin
+							(num "B45")
+						)
+						(pin
+							(num "B46")
+						)
+						(pin
+							(num "B47")
+						)
+						(pin
+							(num "B48")
+						)
+						(pin
+							(num "B49")
+						)
+						(pin
+							(num "B50")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "BB0500220F-1002C-001")
+			(footprint "footprints:BB0500220F-1002C-001")
+			(description "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			(fields
+				(field
+					(name "LCSC#") "C42421167")
+				(field
+					(name "Manufacturer") "ZGWD")
+				(field
+					(name "Part Number") "BB0500220F-1002C-001")
+				(field
+					(name "Footprint") "footprints:BB0500220F-1002C-001")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Conn_02x50_Row_Letter_First")
+				(description "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			)
+			(property
+				(name "LCSC#")
+				(value "C42421167")
+			)
+			(property
+				(name "Manufacturer")
+				(value "ZGWD")
+			)
+			(property
+				(name "Part Number")
+				(value "BB0500220F-1002C-001")
+			)
+			(property
+				(name "Sheetname")
+				(value "Mezzanine Backplane")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mezzanine Backplane.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1338efda-8b63-422b-ad77-73d2de5e2864")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "A3")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "A10")
+						)
+						(pin
+							(num "A11")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "A13")
+						)
+						(pin
+							(num "A14")
+						)
+						(pin
+							(num "A15")
+						)
+						(pin
+							(num "A16")
+						)
+						(pin
+							(num "A17")
+						)
+						(pin
+							(num "A18")
+						)
+						(pin
+							(num "A19")
+						)
+						(pin
+							(num "A20")
+						)
+						(pin
+							(num "A21")
+						)
+						(pin
+							(num "A22")
+						)
+						(pin
+							(num "A23")
+						)
+						(pin
+							(num "A24")
+						)
+						(pin
+							(num "A25")
+						)
+						(pin
+							(num "A26")
+						)
+						(pin
+							(num "A27")
+						)
+						(pin
+							(num "A28")
+						)
+						(pin
+							(num "A29")
+						)
+						(pin
+							(num "A30")
+						)
+						(pin
+							(num "A31")
+						)
+						(pin
+							(num "A32")
+						)
+						(pin
+							(num "A33")
+						)
+						(pin
+							(num "A34")
+						)
+						(pin
+							(num "A35")
+						)
+						(pin
+							(num "A36")
+						)
+						(pin
+							(num "A37")
+						)
+						(pin
+							(num "A38")
+						)
+						(pin
+							(num "A39")
+						)
+						(pin
+							(num "A40")
+						)
+						(pin
+							(num "A41")
+						)
+						(pin
+							(num "A42")
+						)
+						(pin
+							(num "A43")
+						)
+						(pin
+							(num "A44")
+						)
+						(pin
+							(num "A45")
+						)
+						(pin
+							(num "A46")
+						)
+						(pin
+							(num "A47")
+						)
+						(pin
+							(num "A48")
+						)
+						(pin
+							(num "A49")
+						)
+						(pin
+							(num "A50")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B2")
+						)
+						(pin
+							(num "B3")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "B10")
+						)
+						(pin
+							(num "B11")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "B13")
+						)
+						(pin
+							(num "B14")
+						)
+						(pin
+							(num "B15")
+						)
+						(pin
+							(num "B16")
+						)
+						(pin
+							(num "B17")
+						)
+						(pin
+							(num "B18")
+						)
+						(pin
+							(num "B19")
+						)
+						(pin
+							(num "B20")
+						)
+						(pin
+							(num "B21")
+						)
+						(pin
+							(num "B22")
+						)
+						(pin
+							(num "B23")
+						)
+						(pin
+							(num "B24")
+						)
+						(pin
+							(num "B25")
+						)
+						(pin
+							(num "B26")
+						)
+						(pin
+							(num "B27")
+						)
+						(pin
+							(num "B28")
+						)
+						(pin
+							(num "B29")
+						)
+						(pin
+							(num "B30")
+						)
+						(pin
+							(num "B31")
+						)
+						(pin
+							(num "B32")
+						)
+						(pin
+							(num "B33")
+						)
+						(pin
+							(num "B34")
+						)
+						(pin
+							(num "B35")
+						)
+						(pin
+							(num "B36")
+						)
+						(pin
+							(num "B37")
+						)
+						(pin
+							(num "B38")
+						)
+						(pin
+							(num "B39")
+						)
+						(pin
+							(num "B40")
+						)
+						(pin
+							(num "B41")
+						)
+						(pin
+							(num "B42")
+						)
+						(pin
+							(num "B43")
+						)
+						(pin
+							(num "B44")
+						)
+						(pin
+							(num "B45")
+						)
+						(pin
+							(num "B46")
+						)
+						(pin
+							(num "B47")
+						)
+						(pin
+							(num "B48")
+						)
+						(pin
+							(num "B49")
+						)
+						(pin
+							(num "B50")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "Conn_02x25_Odd_Even")
+			(footprint "footprints:PinSocket_2x25_P2.00mm_Vertical_SMD")
+			(description "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "LCSC#") "C42163108")
+				(field
+					(name "Manufacturer") "Hong Cheng")
+				(field
+					(name "Part Number") "HC-PM200-4.3H-2x25PS")
+				(field
+					(name "Footprint") "footprints:PinSocket_2x25_P2.00mm_Vertical_SMD")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x25_Odd_Even")
+				(description "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC#")
+				(value "C42163108")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hong Cheng")
+			)
+			(property
+				(name "Part Number")
+				(value "HC-PM200-4.3H-2x25PS")
+			)
+			(property
+				(name "Sheetname")
+				(value "Mezzanine Backplane")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mezzanine Backplane.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f1f3273-6ed9-4e8d-9fc3-a4eed9346d41")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "50")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "Conn_02x25_Odd_Even")
+			(footprint "footprints:PinSocket_2x25_P2.00mm_Vertical_SMD")
+			(description "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "LCSC#") "C42163108")
+				(field
+					(name "Manufacturer") "Hong Cheng")
+				(field
+					(name "Part Number") "HC-PM200-4.3H-2x25PS")
+				(field
+					(name "Footprint") "footprints:PinSocket_2x25_P2.00mm_Vertical_SMD")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x25_Odd_Even")
+				(description "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC#")
+				(value "C42163108")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hong Cheng")
+			)
+			(property
+				(name "Part Number")
+				(value "HC-PM200-4.3H-2x25PS")
+			)
+			(property
+				(name "Sheetname")
+				(value "Mezzanine Backplane")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mezzanine Backplane.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bae2a0de-8ed8-4c06-bb70-5504a617ad9e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "50")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x25_Odd_Even")
+			(description "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x25_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "Pin_13")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "Pin_14")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "Pin_15")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "Pin_16")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "Pin_17")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "Pin_18")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "Pin_19")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "Pin_20")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "Pin_21")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "Pin_22")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "Pin_23")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "Pin_24")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "Pin_25")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "Pin_26")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "Pin_27")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "Pin_28")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "Pin_29")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "Pin_30")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "Pin_31")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "Pin_32")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "Pin_33")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "Pin_34")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "Pin_35")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "Pin_36")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "Pin_37")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "Pin_38")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "Pin_39")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "Pin_40")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "Pin_41")
+					(type "passive")
+				)
+				(pin
+					(num "42")
+					(name "Pin_42")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "Pin_43")
+					(type "passive")
+				)
+				(pin
+					(num "44")
+					(name "Pin_44")
+					(type "passive")
+				)
+				(pin
+					(num "45")
+					(name "Pin_45")
+					(type "passive")
+				)
+				(pin
+					(num "46")
+					(name "Pin_46")
+					(type "passive")
+				)
+				(pin
+					(num "47")
+					(name "Pin_47")
+					(type "passive")
+				)
+				(pin
+					(num "48")
+					(name "Pin_48")
+					(type "passive")
+				)
+				(pin
+					(num "49")
+					(name "Pin_49")
+					(type "passive")
+				)
+				(pin
+					(num "50")
+					(name "Pin_50")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "symbols")
+			(part "Conn_02x50_Row_Letter_First")
+			(description "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J1")
+				(field
+					(name "Value") "BB0500400F-1002C-001")
+				(field
+					(name "Footprint") "footprints:BB0500400F-1002C-001")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "\"Generic connector, double row, 02x50, row letter first pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. A1, ..., AN; A1, ..., AN), script generated\"")
+				(field
+					(name "LCSC#") "C42421210")
+				(field
+					(name "Manufacturer") "ZGWD")
+				(field
+					(name "Part Number") "BB0500400F-1002C-001")
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "Pin_A1")
+					(type "passive")
+				)
+				(pin
+					(num "A2")
+					(name "Pin_A2")
+					(type "passive")
+				)
+				(pin
+					(num "A3")
+					(name "Pin_A3")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "Pin_A4")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "Pin_A5")
+					(type "passive")
+				)
+				(pin
+					(num "A6")
+					(name "Pin_A6")
+					(type "passive")
+				)
+				(pin
+					(num "A7")
+					(name "Pin_A7")
+					(type "passive")
+				)
+				(pin
+					(num "A8")
+					(name "Pin_A8")
+					(type "passive")
+				)
+				(pin
+					(num "A9")
+					(name "Pin_A9")
+					(type "passive")
+				)
+				(pin
+					(num "A10")
+					(name "Pin_A10")
+					(type "passive")
+				)
+				(pin
+					(num "A11")
+					(name "Pin_A11")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "Pin_A12")
+					(type "passive")
+				)
+				(pin
+					(num "A13")
+					(name "Pin_A13")
+					(type "passive")
+				)
+				(pin
+					(num "A14")
+					(name "Pin_A14")
+					(type "passive")
+				)
+				(pin
+					(num "A15")
+					(name "Pin_A15")
+					(type "passive")
+				)
+				(pin
+					(num "A16")
+					(name "Pin_A16")
+					(type "passive")
+				)
+				(pin
+					(num "A17")
+					(name "Pin_A17")
+					(type "passive")
+				)
+				(pin
+					(num "A18")
+					(name "Pin_A18")
+					(type "passive")
+				)
+				(pin
+					(num "A19")
+					(name "Pin_A19")
+					(type "passive")
+				)
+				(pin
+					(num "A20")
+					(name "Pin_A20")
+					(type "passive")
+				)
+				(pin
+					(num "A21")
+					(name "Pin_A21")
+					(type "passive")
+				)
+				(pin
+					(num "A22")
+					(name "Pin_A22")
+					(type "passive")
+				)
+				(pin
+					(num "A23")
+					(name "Pin_A23")
+					(type "passive")
+				)
+				(pin
+					(num "A24")
+					(name "Pin_A24")
+					(type "passive")
+				)
+				(pin
+					(num "A25")
+					(name "Pin_A25")
+					(type "passive")
+				)
+				(pin
+					(num "A26")
+					(name "Pin_A26")
+					(type "passive")
+				)
+				(pin
+					(num "A27")
+					(name "Pin_A27")
+					(type "passive")
+				)
+				(pin
+					(num "A28")
+					(name "Pin_A28")
+					(type "passive")
+				)
+				(pin
+					(num "A29")
+					(name "Pin_A29")
+					(type "passive")
+				)
+				(pin
+					(num "A30")
+					(name "Pin_A30")
+					(type "passive")
+				)
+				(pin
+					(num "A31")
+					(name "Pin_A31")
+					(type "passive")
+				)
+				(pin
+					(num "A32")
+					(name "Pin_A32")
+					(type "passive")
+				)
+				(pin
+					(num "A33")
+					(name "Pin_A33")
+					(type "passive")
+				)
+				(pin
+					(num "A34")
+					(name "Pin_A34")
+					(type "passive")
+				)
+				(pin
+					(num "A35")
+					(name "Pin_A35")
+					(type "passive")
+				)
+				(pin
+					(num "A36")
+					(name "Pin_A36")
+					(type "passive")
+				)
+				(pin
+					(num "A37")
+					(name "Pin_A37")
+					(type "passive")
+				)
+				(pin
+					(num "A38")
+					(name "Pin_A38")
+					(type "passive")
+				)
+				(pin
+					(num "A39")
+					(name "Pin_A39")
+					(type "passive")
+				)
+				(pin
+					(num "A40")
+					(name "Pin_A40")
+					(type "passive")
+				)
+				(pin
+					(num "A41")
+					(name "Pin_A41")
+					(type "passive")
+				)
+				(pin
+					(num "A42")
+					(name "Pin_A42")
+					(type "passive")
+				)
+				(pin
+					(num "A43")
+					(name "Pin_A43")
+					(type "passive")
+				)
+				(pin
+					(num "A44")
+					(name "Pin_A44")
+					(type "passive")
+				)
+				(pin
+					(num "A45")
+					(name "Pin_A45")
+					(type "passive")
+				)
+				(pin
+					(num "A46")
+					(name "Pin_A46")
+					(type "passive")
+				)
+				(pin
+					(num "A47")
+					(name "Pin_A47")
+					(type "passive")
+				)
+				(pin
+					(num "A48")
+					(name "Pin_A48")
+					(type "passive")
+				)
+				(pin
+					(num "A49")
+					(name "Pin_A49")
+					(type "passive")
+				)
+				(pin
+					(num "A50")
+					(name "Pin_A50")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "Pin_B1")
+					(type "passive")
+				)
+				(pin
+					(num "B2")
+					(name "Pin_B2")
+					(type "passive")
+				)
+				(pin
+					(num "B3")
+					(name "Pin_B3")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "Pin_B4")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "Pin_B5")
+					(type "passive")
+				)
+				(pin
+					(num "B6")
+					(name "Pin_B6")
+					(type "passive")
+				)
+				(pin
+					(num "B7")
+					(name "Pin_B7")
+					(type "passive")
+				)
+				(pin
+					(num "B8")
+					(name "Pin_B8")
+					(type "passive")
+				)
+				(pin
+					(num "B9")
+					(name "Pin_B9")
+					(type "passive")
+				)
+				(pin
+					(num "B10")
+					(name "Pin_B10")
+					(type "passive")
+				)
+				(pin
+					(num "B11")
+					(name "Pin_B11")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "Pin_B12")
+					(type "passive")
+				)
+				(pin
+					(num "B13")
+					(name "Pin_B13")
+					(type "passive")
+				)
+				(pin
+					(num "B14")
+					(name "Pin_B14")
+					(type "passive")
+				)
+				(pin
+					(num "B15")
+					(name "Pin_B15")
+					(type "passive")
+				)
+				(pin
+					(num "B16")
+					(name "Pin_B16")
+					(type "passive")
+				)
+				(pin
+					(num "B17")
+					(name "Pin_B17")
+					(type "passive")
+				)
+				(pin
+					(num "B18")
+					(name "Pin_B18")
+					(type "passive")
+				)
+				(pin
+					(num "B19")
+					(name "Pin_B19")
+					(type "passive")
+				)
+				(pin
+					(num "B20")
+					(name "Pin_B20")
+					(type "passive")
+				)
+				(pin
+					(num "B21")
+					(name "Pin_B21")
+					(type "passive")
+				)
+				(pin
+					(num "B22")
+					(name "Pin_B22")
+					(type "passive")
+				)
+				(pin
+					(num "B23")
+					(name "Pin_B23")
+					(type "passive")
+				)
+				(pin
+					(num "B24")
+					(name "Pin_B24")
+					(type "passive")
+				)
+				(pin
+					(num "B25")
+					(name "Pin_B25")
+					(type "passive")
+				)
+				(pin
+					(num "B26")
+					(name "Pin_B26")
+					(type "passive")
+				)
+				(pin
+					(num "B27")
+					(name "Pin_B27")
+					(type "passive")
+				)
+				(pin
+					(num "B28")
+					(name "Pin_B28")
+					(type "passive")
+				)
+				(pin
+					(num "B29")
+					(name "Pin_B29")
+					(type "passive")
+				)
+				(pin
+					(num "B30")
+					(name "Pin_B30")
+					(type "passive")
+				)
+				(pin
+					(num "B31")
+					(name "Pin_B31")
+					(type "passive")
+				)
+				(pin
+					(num "B32")
+					(name "Pin_B32")
+					(type "passive")
+				)
+				(pin
+					(num "B33")
+					(name "Pin_B33")
+					(type "passive")
+				)
+				(pin
+					(num "B34")
+					(name "Pin_B34")
+					(type "passive")
+				)
+				(pin
+					(num "B35")
+					(name "Pin_B35")
+					(type "passive")
+				)
+				(pin
+					(num "B36")
+					(name "Pin_B36")
+					(type "passive")
+				)
+				(pin
+					(num "B37")
+					(name "Pin_B37")
+					(type "passive")
+				)
+				(pin
+					(num "B38")
+					(name "Pin_B38")
+					(type "passive")
+				)
+				(pin
+					(num "B39")
+					(name "Pin_B39")
+					(type "passive")
+				)
+				(pin
+					(num "B40")
+					(name "Pin_B40")
+					(type "passive")
+				)
+				(pin
+					(num "B41")
+					(name "Pin_B41")
+					(type "passive")
+				)
+				(pin
+					(num "B42")
+					(name "Pin_B42")
+					(type "passive")
+				)
+				(pin
+					(num "B43")
+					(name "Pin_B43")
+					(type "passive")
+				)
+				(pin
+					(num "B44")
+					(name "Pin_B44")
+					(type "passive")
+				)
+				(pin
+					(num "B45")
+					(name "Pin_B45")
+					(type "passive")
+				)
+				(pin
+					(num "B46")
+					(name "Pin_B46")
+					(type "passive")
+				)
+				(pin
+					(num "B47")
+					(name "Pin_B47")
+					(type "passive")
+				)
+				(pin
+					(num "B48")
+					(name "Pin_B48")
+					(type "passive")
+				)
+				(pin
+					(num "B49")
+					(name "Pin_B49")
+					(type "passive")
+				)
+				(pin
+					(num "B50")
+					(name "Pin_B50")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3.3V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A40")
+				(pinfunction "Pin_A40_A40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A41")
+				(pinfunction "Pin_A41_A41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B40")
+				(pinfunction "Pin_B40_B40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B41")
+				(pinfunction "Pin_B41_B41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A40")
+				(pinfunction "Pin_A40_A40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A41")
+				(pinfunction "Pin_A41_A41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B40")
+				(pinfunction "Pin_B40_B40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B41")
+				(pinfunction "Pin_B41_B41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "46")
+				(pinfunction "Pin_46_46")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "46")
+				(pinfunction "Pin_46_46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A43")
+				(pinfunction "Pin_A43_A43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A44")
+				(pinfunction "Pin_A44_A44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B43")
+				(pinfunction "Pin_B43_B43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B44")
+				(pinfunction "Pin_B44_B44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A43")
+				(pinfunction "Pin_A43_A43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A44")
+				(pinfunction "Pin_A44_A44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B43")
+				(pinfunction "Pin_B43_B43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B44")
+				(pinfunction "Pin_B44_B44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "45")
+				(pinfunction "Pin_45_45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "45")
+				(pinfunction "Pin_45_45")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "+24V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A47")
+				(pinfunction "Pin_A47_A47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A48")
+				(pinfunction "Pin_A48_A48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A49")
+				(pinfunction "Pin_A49_A49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A50")
+				(pinfunction "Pin_A50_A50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B47")
+				(pinfunction "Pin_B47_B47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B48")
+				(pinfunction "Pin_B48_B48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B49")
+				(pinfunction "Pin_B49_B49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B50")
+				(pinfunction "Pin_B50_B50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A47")
+				(pinfunction "Pin_A47_A47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A48")
+				(pinfunction "Pin_A48_A48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A49")
+				(pinfunction "Pin_A49_A49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A50")
+				(pinfunction "Pin_A50_A50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B47")
+				(pinfunction "Pin_B47_B47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B48")
+				(pinfunction "Pin_B48_B48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B49")
+				(pinfunction "Pin_B49_B49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B50")
+				(pinfunction "Pin_B50_B50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "49")
+				(pinfunction "Pin_49_49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "50")
+				(pinfunction "Pin_50_50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "49")
+				(pinfunction "Pin_49_49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "50")
+				(pinfunction "Pin_50_50")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/L_0")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A2")
+				(pinfunction "Pin_A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/L_1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B2")
+				(pinfunction "Pin_B2_B2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/L_2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A3")
+				(pinfunction "Pin_A3_A3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/L_3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B3")
+				(pinfunction "Pin_B3_B3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/L_4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "Pin_A5_A5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/L_5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "Pin_B5_B5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/L_6")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "Pin_A6_A6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/L_7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "Pin_B6_B6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/L_8")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "Pin_A8_A8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/L_9")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "Pin_B8_B8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/L_10")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "Pin_A9_A9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/L_11")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "Pin_B9_B9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/L_12")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A11")
+				(pinfunction "Pin_A11_A11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/L_13")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B11")
+				(pinfunction "Pin_B11_B11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/L_14")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "Pin_A12_A12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/L_15")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "Pin_B12_B12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/L_16")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A14")
+				(pinfunction "Pin_A14_A14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A14")
+				(pinfunction "Pin_A14_A14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/L_17")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B14")
+				(pinfunction "Pin_B14_B14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B14")
+				(pinfunction "Pin_B14_B14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/L_18")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A15")
+				(pinfunction "Pin_A15_A15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A15")
+				(pinfunction "Pin_A15_A15")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/L_19")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B15")
+				(pinfunction "Pin_B15_B15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B15")
+				(pinfunction "Pin_B15_B15")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/L_20")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A17")
+				(pinfunction "Pin_A17_A17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A17")
+				(pinfunction "Pin_A17_A17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/L_21")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B17")
+				(pinfunction "Pin_B17_B17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B17")
+				(pinfunction "Pin_B17_B17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/L_22")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A18")
+				(pinfunction "Pin_A18_A18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A18")
+				(pinfunction "Pin_A18_A18")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/L_23")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B18")
+				(pinfunction "Pin_B18_B18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B18")
+				(pinfunction "Pin_B18_B18")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/L_24")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A20")
+				(pinfunction "Pin_A20_A20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A20")
+				(pinfunction "Pin_A20_A20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/L_25")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B20")
+				(pinfunction "Pin_B20_B20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B20")
+				(pinfunction "Pin_B20_B20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/L_26")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A21")
+				(pinfunction "Pin_A21_A21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A21")
+				(pinfunction "Pin_A21_A21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/L_27")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B21")
+				(pinfunction "Pin_B21_B21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B21")
+				(pinfunction "Pin_B21_B21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/L_28")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A23")
+				(pinfunction "Pin_A23_A23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A23")
+				(pinfunction "Pin_A23_A23")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/L_29")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B23")
+				(pinfunction "Pin_B23_B23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B23")
+				(pinfunction "Pin_B23_B23")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "/L_30")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A24")
+				(pinfunction "Pin_A24_A24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A24")
+				(pinfunction "Pin_A24_A24")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/L_31")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B24")
+				(pinfunction "Pin_B24_B24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B24")
+				(pinfunction "Pin_B24_B24")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/L_32")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A26")
+				(pinfunction "Pin_A26_A26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A26")
+				(pinfunction "Pin_A26_A26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "/L_33")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B26")
+				(pinfunction "Pin_B26_B26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B26")
+				(pinfunction "Pin_B26_B26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "/L_34")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A27")
+				(pinfunction "Pin_A27_A27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A27")
+				(pinfunction "Pin_A27_A27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "/L_35")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B27")
+				(pinfunction "Pin_B27_B27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B27")
+				(pinfunction "Pin_B27_B27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/L_36")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A29")
+				(pinfunction "Pin_A29_A29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A29")
+				(pinfunction "Pin_A29_A29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/L_37")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B29")
+				(pinfunction "Pin_B29_B29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B29")
+				(pinfunction "Pin_B29_B29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "13")
+				(pinfunction "Pin_13_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "14")
+				(pinfunction "Pin_14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "13")
+				(pinfunction "Pin_13_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "14")
+				(pinfunction "Pin_14_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "/L_38")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A30")
+				(pinfunction "Pin_A30_A30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A30")
+				(pinfunction "Pin_A30_A30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "16")
+				(pinfunction "Pin_16_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "17")
+				(pinfunction "Pin_17_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "16")
+				(pinfunction "Pin_16_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "17")
+				(pinfunction "Pin_17_17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "/L_39")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B30")
+				(pinfunction "Pin_B30_B30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B30")
+				(pinfunction "Pin_B30_B30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "18")
+				(pinfunction "Pin_18_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "19")
+				(pinfunction "Pin_19_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "18")
+				(pinfunction "Pin_18_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "19")
+				(pinfunction "Pin_19_19")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "/L_40")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A32")
+				(pinfunction "Pin_A32_A32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A32")
+				(pinfunction "Pin_A32_A32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "20")
+				(pinfunction "Pin_20_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "21")
+				(pinfunction "Pin_21_21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "20")
+				(pinfunction "Pin_20_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "21")
+				(pinfunction "Pin_21_21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "/L_41")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B32")
+				(pinfunction "Pin_B32_B32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B32")
+				(pinfunction "Pin_B32_B32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "23")
+				(pinfunction "Pin_23_23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "24")
+				(pinfunction "Pin_24_24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "23")
+				(pinfunction "Pin_23_23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "24")
+				(pinfunction "Pin_24_24")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "/L_42")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A33")
+				(pinfunction "Pin_A33_A33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A33")
+				(pinfunction "Pin_A33_A33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "25")
+				(pinfunction "Pin_25_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "26")
+				(pinfunction "Pin_26_26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "25")
+				(pinfunction "Pin_25_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "26")
+				(pinfunction "Pin_26_26")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "/L_43")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B33")
+				(pinfunction "Pin_B33_B33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B33")
+				(pinfunction "Pin_B33_B33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "27")
+				(pinfunction "Pin_27_27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "28")
+				(pinfunction "Pin_28_28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "27")
+				(pinfunction "Pin_27_27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "28")
+				(pinfunction "Pin_28_28")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "/L_44")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A35")
+				(pinfunction "Pin_A35_A35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A35")
+				(pinfunction "Pin_A35_A35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "30")
+				(pinfunction "Pin_30_30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "31")
+				(pinfunction "Pin_31_31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "30")
+				(pinfunction "Pin_30_30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "31")
+				(pinfunction "Pin_31_31")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "/L_45")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B35")
+				(pinfunction "Pin_B35_B35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B35")
+				(pinfunction "Pin_B35_B35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "32")
+				(pinfunction "Pin_32_32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "33")
+				(pinfunction "Pin_33_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "32")
+				(pinfunction "Pin_32_32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "33")
+				(pinfunction "Pin_33_33")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "/L_46")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A36")
+				(pinfunction "Pin_A36_A36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A36")
+				(pinfunction "Pin_A36_A36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "34")
+				(pinfunction "Pin_34_34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "35")
+				(pinfunction "Pin_35_35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "34")
+				(pinfunction "Pin_34_34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "35")
+				(pinfunction "Pin_35_35")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "/L_47")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B36")
+				(pinfunction "Pin_B36_B36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B36")
+				(pinfunction "Pin_B36_B36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "37")
+				(pinfunction "Pin_37_37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "38")
+				(pinfunction "Pin_38_38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "37")
+				(pinfunction "Pin_37_37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "38")
+				(pinfunction "Pin_38_38")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "/L_48")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A38")
+				(pinfunction "Pin_A38_A38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "39")
+				(pinfunction "Pin_39_39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "40")
+				(pinfunction "Pin_40_40")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "/L_49")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B38")
+				(pinfunction "Pin_B38_B38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "41")
+				(pinfunction "Pin_41_41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "42")
+				(pinfunction "Pin_42_42")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "/R_0")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A2")
+				(pinfunction "Pin_A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "/R_1")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B2")
+				(pinfunction "Pin_B2_B2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "/R_2")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A3")
+				(pinfunction "Pin_A3_A3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "/R_3")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B3")
+				(pinfunction "Pin_B3_B3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "/R_4")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A5")
+				(pinfunction "Pin_A5_A5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "59")
+			(name "/R_5")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B5")
+				(pinfunction "Pin_B5_B5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "60")
+			(name "/R_6")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A6")
+				(pinfunction "Pin_A6_A6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "61")
+			(name "/R_7")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B6")
+				(pinfunction "Pin_B6_B6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "62")
+			(name "/R_8")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A8")
+				(pinfunction "Pin_A8_A8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "/R_9")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B8")
+				(pinfunction "Pin_B8_B8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "64")
+			(name "/R_10")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A9")
+				(pinfunction "Pin_A9_A9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "65")
+			(name "/R_11")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B9")
+				(pinfunction "Pin_B9_B9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "66")
+			(name "/R_12")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A11")
+				(pinfunction "Pin_A11_A11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "67")
+			(name "/R_13")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B11")
+				(pinfunction "Pin_B11_B11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "68")
+			(name "/R_14")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A12")
+				(pinfunction "Pin_A12_A12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "/R_15")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B12")
+				(pinfunction "Pin_B12_B12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
+			(name "/R_48")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A38")
+				(pinfunction "Pin_A38_A38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "40")
+				(pinfunction "Pin_40_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "39")
+				(pinfunction "Pin_39_39")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "71")
+			(name "/R_49")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B38")
+				(pinfunction "Pin_B38_B38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "42")
+				(pinfunction "Pin_42_42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "41")
+				(pinfunction "Pin_41_41")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "72")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "Pin_A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A10")
+				(pinfunction "Pin_A10_A10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A13")
+				(pinfunction "Pin_A13_A13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A16")
+				(pinfunction "Pin_A16_A16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A19")
+				(pinfunction "Pin_A19_A19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A22")
+				(pinfunction "Pin_A22_A22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A25")
+				(pinfunction "Pin_A25_A25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A28")
+				(pinfunction "Pin_A28_A28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A31")
+				(pinfunction "Pin_A31_A31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A34")
+				(pinfunction "Pin_A34_A34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A37")
+				(pinfunction "Pin_A37_A37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A39")
+				(pinfunction "Pin_A39_A39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "Pin_A4_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A42")
+				(pinfunction "Pin_A42_A42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A45")
+				(pinfunction "Pin_A45_A45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "Pin_A7_A7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "Pin_B1_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B10")
+				(pinfunction "Pin_B10_B10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B13")
+				(pinfunction "Pin_B13_B13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B16")
+				(pinfunction "Pin_B16_B16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B19")
+				(pinfunction "Pin_B19_B19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B22")
+				(pinfunction "Pin_B22_B22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B25")
+				(pinfunction "Pin_B25_B25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B28")
+				(pinfunction "Pin_B28_B28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B31")
+				(pinfunction "Pin_B31_B31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B34")
+				(pinfunction "Pin_B34_B34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B37")
+				(pinfunction "Pin_B37_B37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B39")
+				(pinfunction "Pin_B39_B39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "Pin_B4_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B42")
+				(pinfunction "Pin_B42_B42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B45")
+				(pinfunction "Pin_B45_B45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "Pin_B7_B7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A1")
+				(pinfunction "Pin_A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A10")
+				(pinfunction "Pin_A10_A10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A13")
+				(pinfunction "Pin_A13_A13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A16")
+				(pinfunction "Pin_A16_A16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A19")
+				(pinfunction "Pin_A19_A19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A22")
+				(pinfunction "Pin_A22_A22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A25")
+				(pinfunction "Pin_A25_A25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A28")
+				(pinfunction "Pin_A28_A28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A31")
+				(pinfunction "Pin_A31_A31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A34")
+				(pinfunction "Pin_A34_A34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A37")
+				(pinfunction "Pin_A37_A37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A39")
+				(pinfunction "Pin_A39_A39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A4")
+				(pinfunction "Pin_A4_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A42")
+				(pinfunction "Pin_A42_A42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A45")
+				(pinfunction "Pin_A45_A45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "A7")
+				(pinfunction "Pin_A7_A7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B1")
+				(pinfunction "Pin_B1_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B10")
+				(pinfunction "Pin_B10_B10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B13")
+				(pinfunction "Pin_B13_B13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B16")
+				(pinfunction "Pin_B16_B16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B19")
+				(pinfunction "Pin_B19_B19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B22")
+				(pinfunction "Pin_B22_B22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B25")
+				(pinfunction "Pin_B25_B25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B28")
+				(pinfunction "Pin_B28_B28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B31")
+				(pinfunction "Pin_B31_B31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B34")
+				(pinfunction "Pin_B34_B34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B37")
+				(pinfunction "Pin_B37_B37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B39")
+				(pinfunction "Pin_B39_B39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B4")
+				(pinfunction "Pin_B4_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B42")
+				(pinfunction "Pin_B42_B42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B45")
+				(pinfunction "Pin_B45_B45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "B7")
+				(pinfunction "Pin_B7_B7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "15")
+				(pinfunction "Pin_15_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "22")
+				(pinfunction "Pin_22_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "29")
+				(pinfunction "Pin_29_29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "36")
+				(pinfunction "Pin_36_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "43")
+				(pinfunction "Pin_43_43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "44")
+				(pinfunction "Pin_44_44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "47")
+				(pinfunction "Pin_47_47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "48")
+				(pinfunction "Pin_48_48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "15")
+				(pinfunction "Pin_15_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "22")
+				(pinfunction "Pin_22_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "29")
+				(pinfunction "Pin_29_29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "36")
+				(pinfunction "Pin_36_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "43")
+				(pinfunction "Pin_43_43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "44")
+				(pinfunction "Pin_44_44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "47")
+				(pinfunction "Pin_47_47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "48")
+				(pinfunction "Pin_48_48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(J1-Pin_A46-PadA46)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A46")
+				(pinfunction "Pin_A46_A46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(J1-Pin_B46-PadB46)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B46")
+				(pinfunction "Pin_B46_B46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(J2-Pin_A46-PadA46)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A46")
+				(pinfunction "Pin_A46_A46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(J2-Pin_B46-PadB46)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B46")
+				(pinfunction "Pin_B46_B46")
+				(pintype "passive")
+			)
+		)
+	)
+)
