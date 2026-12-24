@@ -4584,17 +4584,6 @@
 		)
 		(uuid "fe7dbde3-f133-453c-9e31-007fc4828ceb")
 	)
-	(hierarchical_label "MODULE_RX"
-		(shape output)
-		(at 231.14 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "009c2792-7bf2-46e7-a166-970b6ffb13d3")
-	)
 	(hierarchical_label "IO_9"
 		(shape tri_state)
 		(at 125.73 107.95 0)
@@ -4650,28 +4639,6 @@
 		)
 		(uuid "251bdcdf-8339-4717-8299-a5dc6e10c38c")
 	)
-	(hierarchical_label "CONTROLLER_TX"
-		(shape output)
-		(at 266.7 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2bc66995-b236-4e16-a5d6-73e331050909")
-	)
-	(hierarchical_label "IO_9"
-		(shape tri_state)
-		(at 231.14 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2da40562-d9e9-4d1e-b34e-bcb307d34414")
-	)
 	(hierarchical_label "IO_2"
 		(shape tri_state)
 		(at 125.73 90.17 0)
@@ -4716,72 +4683,6 @@
 		)
 		(uuid "45bd595e-2144-4202-b8b3-9e4f80795ed3")
 	)
-	(hierarchical_label "IO_1"
-		(shape tri_state)
-		(at 231.14 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "47d4a4fb-621b-45b4-8c22-8be3a4ed4311")
-	)
-	(hierarchical_label "MODULE_TX"
-		(shape input)
-		(at 231.14 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4d1ac333-49cf-4831-ba38-8b70654b0603")
-	)
-	(hierarchical_label "IO_8"
-		(shape tri_state)
-		(at 266.7 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "574fa193-4ed7-4a05-bef4-4306668159fa")
-	)
-	(hierarchical_label "IO_13"
-		(shape tri_state)
-		(at 231.14 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "591c761e-fbd0-4f31-80d9-514926337146")
-	)
-	(hierarchical_label "CONTROLLER_RX"
-		(shape input)
-		(at 266.7 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5d033de4-acfd-467b-8c90-1db9edd5dcbf")
-	)
-	(hierarchical_label "IO_10"
-		(shape tri_state)
-		(at 231.14 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "641479c6-6d8b-4d8c-bb3f-5c1bd4ed2af1")
-	)
 	(hierarchical_label "IO_14"
 		(shape tri_state)
 		(at 231.14 115.57 180)
@@ -4815,28 +4716,6 @@
 		)
 		(uuid "6f32f087-c243-4ecf-a451-3362ee752383")
 	)
-	(hierarchical_label "IO_15"
-		(shape tri_state)
-		(at 266.7 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "78675889-da01-4a45-a841-efc63c40df9b")
-	)
-	(hierarchical_label "IO_12"
-		(shape tri_state)
-		(at 266.7 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7a4c9bdc-348a-4fcc-90f0-995b6cf4746c")
-	)
 	(hierarchical_label "CONTROLLER_TX"
 		(shape output)
 		(at 38.1 85.09 180)
@@ -4847,28 +4726,6 @@
 			(justify right)
 		)
 		(uuid "7aa0b6f6-255c-4dab-a110-54b962b84733")
-	)
-	(hierarchical_label "IO_2"
-		(shape tri_state)
-		(at 231.14 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7d806d3e-31bc-46e1-8828-f19a187ce4c5")
-	)
-	(hierarchical_label "IO_7"
-		(shape tri_state)
-		(at 266.7 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84b613bc-3915-4b97-959c-8010c3030746")
 	)
 	(hierarchical_label "IO_10"
 		(shape tri_state)
@@ -4914,28 +4771,6 @@
 		)
 		(uuid "bb4dccb9-85e8-4ce2-88d6-6f6a7e0ca987")
 	)
-	(hierarchical_label "IO_11"
-		(shape tri_state)
-		(at 266.7 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bbbd820b-0f72-4203-b644-726f7d1aae3a")
-	)
-	(hierarchical_label "IO_0"
-		(shape tri_state)
-		(at 266.7 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c8115fa8-6ced-46ec-8e4b-1ff0684376e4")
-	)
 	(hierarchical_label "IO_5"
 		(shape tri_state)
 		(at 125.73 97.79 0)
@@ -4947,28 +4782,6 @@
 		)
 		(uuid "c8c544f9-fcf8-4548-88ca-6b1de7a0ad07")
 	)
-	(hierarchical_label "IO_6"
-		(shape tri_state)
-		(at 231.14 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf7d2734-58ba-4300-a720-e50757374102")
-	)
-	(hierarchical_label "IO_3"
-		(shape tri_state)
-		(at 266.7 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "eb262f58-8a77-4de1-9918-b67d4742fc6b")
-	)
 	(hierarchical_label "IO_4"
 		(shape tri_state)
 		(at 125.73 95.25 0)
@@ -4979,17 +4792,6 @@
 			(justify left)
 		)
 		(uuid "ede12d20-9a2d-42f4-a368-f0ed919ad6e3")
-	)
-	(hierarchical_label "IO_5"
-		(shape tri_state)
-		(at 231.14 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f3dba3a5-f46d-4a7d-bed8-59a2776dacad")
 	)
 	(hierarchical_label "IO_15"
 		(shape tri_state)
@@ -5012,17 +4814,6 @@
 			(justify left)
 		)
 		(uuid "fc8724a4-c1a0-4690-83f2-6595f1d74559")
-	)
-	(hierarchical_label "IO_4"
-		(shape tri_state)
-		(at 266.7 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fcf24b07-9dfe-4169-9ef4-db45c1b47817")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8392,5 +8183,214 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "MODULE_RX"
+		(shape output)
+		(at 231.14 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b281f471-b780-4666-b96c-bb965be5db79")
+	)
+	(hierarchical_label "CONTROLLER_TX"
+		(shape output)
+		(at 231.14 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5ac34d7c-aab3-421e-b973-4dd24089bcb2")
+	)
+	(hierarchical_label "MODULE_TX"
+		(shape input)
+		(at 266.7 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd7ff7d6-fa7d-4dfe-b762-279cb5dc1ba8")
+	)
+	(hierarchical_label "CONTROLLER_RX"
+		(shape input)
+		(at 266.7 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4d03888b-3907-41b6-9ec8-aaa1b707b0f7")
+	)
+	(hierarchical_label "IO_13"
+		(shape tri_state)
+		(at 231.14 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a77872db-6b03-4357-837b-536682d84d9c")
+	)
+	(hierarchical_label "IO_15"
+		(shape tri_state)
+		(at 231.14 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0cd02a41-d584-4482-9a3a-f29ac0e01cde")
+	)
+	(hierarchical_label "IO_12"
+		(shape tri_state)
+		(at 266.7 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93eaf95a-d7a7-4059-a3eb-7080fe71e525")
+	)
+	(hierarchical_label "IO_11"
+		(shape tri_state)
+		(at 266.7 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad4224ed-13c6-4753-835e-0ef141e3b35a")
+	)
+	(hierarchical_label "IO_5"
+		(shape tri_state)
+		(at 231.14 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e10dd5bc-9a7c-4fd1-8704-5ac9b7fb899a")
+	)
+	(hierarchical_label "IO_6"
+		(shape tri_state)
+		(at 231.14 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36d8d831-d02f-45c5-82c1-eb816861f402")
+	)
+	(hierarchical_label "IO_4"
+		(shape tri_state)
+		(at 266.7 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "712f87e7-3bc7-40c0-b9ef-0b34fa49918f")
+	)
+	(hierarchical_label "IO_7"
+		(shape tri_state)
+		(at 266.7 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d05424c-f601-42f9-85b9-9468289aa381")
+	)
+	(hierarchical_label "IO_8"
+		(shape tri_state)
+		(at 231.14 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aeda2e2e-dc88-4f97-839a-0ba5c57fc722")
+	)
+	(hierarchical_label "IO_10"
+		(shape tri_state)
+		(at 266.7 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "971e6808-da1e-4486-ba83-0801d9a021cf")
+	)
+	(hierarchical_label "IO_9"
+		(shape tri_state)
+		(at 266.7 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c83b48cb-c462-4ea4-b1d0-c56ae3422a39")
+	)
+	(hierarchical_label "IO_2"
+		(shape tri_state)
+		(at 231.14 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "18fe39b9-ad28-414c-b7fc-3d357a59b4cc")
+	)
+	(hierarchical_label "IO_0"
+		(shape tri_state)
+		(at 231.14 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0c5c82c3-e26e-46e2-863e-bd0c3a814403")
+	)
+	(hierarchical_label "IO_1"
+		(shape tri_state)
+		(at 266.7 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51ccb863-9d43-4ffa-82e4-d4ac976501bd")
+	)
+	(hierarchical_label "IO_3"
+		(shape tri_state)
+		(at 266.7 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "02a043ad-7c8e-4aa9-93bc-10c511470012")
 	)
 )

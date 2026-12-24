@@ -3264,8 +3264,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
-						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
+						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762) (xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -4112,24 +4111,12 @@
 		(uuid "281779a4-fe37-491b-9f23-c4af798d1072")
 	)
 	(no_connect
-		(at 189.23 77.47)
-		(uuid "5a1d3e88-8d3f-4e3c-9e49-53db5e5b2109")
-	)
-	(no_connect
 		(at 153.67 113.03)
 		(uuid "69ab3b7a-c582-4e7b-8358-7c6840a23c9a")
 	)
 	(no_connect
 		(at 153.67 69.85)
 		(uuid "99a288a2-11e6-4cb9-905a-039aaf2e42e5")
-	)
-	(no_connect
-		(at 189.23 80.01)
-		(uuid "b56c475d-8cde-497d-a372-0965c3bae436")
-	)
-	(no_connect
-		(at 189.23 57.15)
-		(uuid "e85f7a7d-69d2-4c08-ad8f-937718347163")
 	)
 	(no_connect
 		(at 189.23 72.39)
@@ -4497,16 +4484,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 110.49) (xy 153.67 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45b909a1-9bc0-48d5-9ac4-63ebc36d4dc8")
-	)
-	(wire
-		(pts
 			(xy 146.05 97.79) (xy 153.67 97.79)
 		)
 		(stroke
@@ -4574,16 +4551,6 @@
 			(type default)
 		)
 		(uuid "5212223e-4579-4baa-aa8a-1a00e7627584")
-	)
-	(wire
-		(pts
-			(xy 146.05 102.87) (xy 153.67 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52e81139-baa8-47a6-8a9a-e0d26a8a13fb")
 	)
 	(wire
 		(pts
@@ -5327,16 +5294,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 115.57) (xy 189.23 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e45250c7-4efd-4efd-ae3b-786b6a1df017")
-	)
-	(wire
-		(pts
 			(xy 166.37 46.99) (xy 168.91 46.99)
 		)
 		(stroke
@@ -5525,16 +5482,6 @@
 		)
 		(uuid "fc720d10-1ac3-4fdc-9e91-379fdd969156")
 	)
-	(label "CONFIG_CLR_N"
-		(at 146.05 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "006262e0-275a-448b-af9e-3150a2e8ce04")
-	)
 	(label "PORT_5{slash}6_VSENSE"
 		(at 191.77 182.88 0)
 		(effects
@@ -5565,16 +5512,6 @@
 		)
 		(uuid "04ee5f9a-54b7-4bb3-89bd-f05ced9c6059")
 	)
-	(label "CONFIG_OE_N"
-		(at 146.05 102.87 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0792e721-2685-4c5b-8eac-48bfe9d2d2ee")
-	)
 	(label "PORT_7{slash}8_VSENSE"
 		(at 191.77 185.42 0)
 		(effects
@@ -5584,16 +5521,6 @@
 			(justify left bottom)
 		)
 		(uuid "0846f6f1-a20a-4c0f-b536-c90bb7cd709b")
-	)
-	(label "FAULT_N_HV_BANK_2"
-		(at 196.85 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0e7047a2-dbd9-4228-84e3-d9336a7f23f6")
 	)
 	(label "RX"
 		(at 196.85 113.03 0)
@@ -5625,36 +5552,6 @@
 		)
 		(uuid "1446f226-af4f-4611-8900-471cfc8e0452")
 	)
-	(label "SN"
-		(at 196.85 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1480dd35-d9d1-4703-a46d-c312862dac4f")
-	)
-	(label "LED_R"
-		(at 196.85 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1df5645f-d67c-4339-b20e-641561633903")
-	)
-	(label "HV_BANK_2_CURRENT_SENSE"
-		(at 196.85 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1fba9038-8edf-4ddf-8fe2-585c4991d451")
-	)
 	(label "TX_LOOP"
 		(at 196.85 74.93 0)
 		(effects
@@ -5664,16 +5561,6 @@
 			(justify left bottom)
 		)
 		(uuid "21626699-5ff7-44a6-b720-ed9a8ee7aa89")
-	)
-	(label "FPGA_CLOCK"
-		(at 196.85 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23788c2b-21c9-4b07-957f-46a537a6c2a7")
 	)
 	(label "LV_BANK_1_CURRENT_SENSE"
 		(at 140.97 200.66 180)
@@ -5704,16 +5591,6 @@
 			(justify left bottom)
 		)
 		(uuid "2a9e7320-222e-4ab5-9095-0955d9c6eb2d")
-	)
-	(label "FAULT_N_LV_BANK_1"
-		(at 196.85 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b190112-42a9-427b-8a51-efe0617f77d5")
 	)
 	(label "PORT_3{slash}4_VSENSE"
 		(at 191.77 180.34 0)
@@ -5776,16 +5653,6 @@
 		(uuid "3776bba7-5426-4075-83fe-1f5980bed385")
 	)
 	(label "VCXO_TRIM"
-		(at 146.05 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ae5d483-5811-480d-b075-4011fdc45cd7")
-	)
-	(label "VCXO_TRIM"
 		(at 27.94 168.91 180)
 		(effects
 			(font
@@ -5794,16 +5661,6 @@
 			(justify right bottom)
 		)
 		(uuid "3e925493-a897-455c-9292-2436a08cf3f5")
-	)
-	(label "PROGRAMN"
-		(at 196.85 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "420e339f-fd7c-4d5e-8516-5bbc900339f7")
 	)
 	(label "HV_BANK_2_CURRENT_SENSE"
 		(at 191.77 170.18 0)
@@ -5814,16 +5671,6 @@
 			(justify left bottom)
 		)
 		(uuid "4a025843-4ef4-4630-a6dd-182814a60590")
-	)
-	(label "RX_PASSTHROUGH_ENABLE"
-		(at 146.05 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4dfb9cb4-827c-4ae5-a209-03919530ef68")
 	)
 	(label "INITN"
 		(at 191.77 210.82 0)
@@ -5864,16 +5711,6 @@
 			(justify left bottom)
 		)
 		(uuid "628b5058-702f-459b-b164-b558237936e1")
-	)
-	(label "CCLK"
-		(at 196.85 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "637af6a8-4674-49cf-8513-87d18c187a31")
 	)
 	(label "SWCLK"
 		(at 373.38 35.56 0)
@@ -6005,26 +5842,6 @@
 		)
 		(uuid "8eacb39a-94b0-4dad-bddb-0ca465769967")
 	)
-	(label "LV_BANK_1_CURRENT_SENSE"
-		(at 146.05 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8f6ccf02-2ffa-470d-85b1-76afd72a36b2")
-	)
-	(label "LED_G"
-		(at 196.85 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "975f772d-6108-4121-b6a1-3d3f12e2adc3")
-	)
 	(label "RX"
 		(at 339.09 106.68 180)
 		(effects
@@ -6044,16 +5861,6 @@
 			(justify left bottom)
 		)
 		(uuid "9b70abc4-43b3-44da-9fff-f227e1f60b84")
-	)
-	(label "HV_BANK_1_CURRENT_SENSE"
-		(at 196.85 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c52bda3-ffd8-4eb6-a020-35dcb8959649")
 	)
 	(label "5V_PORT_SENSE"
 		(at 140.97 198.12 180)
@@ -6135,26 +5942,6 @@
 		)
 		(uuid "b579a85b-b4da-48b6-9a1b-af9ce4421891")
 	)
-	(label "PORT_7{slash}8_VSENSE"
-		(at 196.85 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba34bea5-61f4-47cd-91e2-eaff48107525")
-	)
-	(label "5V_PORT_SENSE"
-		(at 146.05 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "caf57b6a-dbd6-4370-8ee3-5ba78c5f0923")
-	)
 	(label "LV_BANK_2_CURRENT_SENSE"
 		(at 146.05 87.63 180)
 		(effects
@@ -6164,16 +5951,6 @@
 			(justify right bottom)
 		)
 		(uuid "ce32e7b1-8c1e-4402-b3d5-51d830001d76")
-	)
-	(label "5V_SENSE"
-		(at 146.05 74.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d329ab69-1ed4-4399-ae82-8a8e6b073c5d")
 	)
 	(label "SPISI"
 		(at 196.85 130.81 0)
@@ -6205,16 +5982,6 @@
 		)
 		(uuid "d7b92c5f-fb99-42b0-836a-e5934e7d7cc7")
 	)
-	(label "24V_SENSE"
-		(at 146.05 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dccfb3fd-606f-4871-ad58-f259b7a2ae31")
-	)
 	(label "TX"
 		(at 332.74 158.75 0)
 		(effects
@@ -6245,16 +6012,6 @@
 		)
 		(uuid "e0a7664f-e54c-4a51-8bdc-d637eb6e4952")
 	)
-	(label "CONFIG_UPDATE"
-		(at 146.05 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e169f809-7247-4457-80bf-9280e68a86f1")
-	)
 	(label "TX"
 		(at 196.85 110.49 0)
 		(effects
@@ -6275,16 +6032,6 @@
 		)
 		(uuid "e40a4182-f9c7-4ec3-894d-038da1445357")
 	)
-	(label "INITN"
-		(at 196.85 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4157f8c-3ed5-48e4-b824-36c6273deec7")
-	)
 	(label "PORT_1{slash}2_VSENSE"
 		(at 196.85 62.23 0)
 		(effects
@@ -6294,16 +6041,6 @@
 			(justify left bottom)
 		)
 		(uuid "e6805bf2-739d-432f-a6a5-b8f579e2ad60")
-	)
-	(label "FAULT_N_HV_BANK_1"
-		(at 196.85 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e71c2c49-1e88-4186-8a76-f4558ef3200e")
 	)
 	(label "CONFIG_CLK"
 		(at 140.97 215.9 180)
@@ -6325,16 +6062,6 @@
 		)
 		(uuid "ef2f0775-dcfd-4aab-baa3-c050f8976c0e")
 	)
-	(label "5V_LOGIC_SENSE"
-		(at 146.05 80.01 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f03e1304-56a3-471a-8aaf-b41fe493e3b6")
-	)
 	(label "LED_B"
 		(at 35.56 74.93 180)
 		(effects
@@ -6354,26 +6081,6 @@
 			(justify right bottom)
 		)
 		(uuid "f5b98fff-5c40-4924-9ad8-26330015461b")
-	)
-	(label "FAULT_N_LV_BANK_2"
-		(at 196.85 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f5db4cac-2d80-4a98-af1e-a214fbcafb28")
-	)
-	(label "LED_B"
-		(at 146.05 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fca6a63b-dfcc-444f-b42d-25e7cee36fce")
 	)
 	(label "CCLK"
 		(at 191.77 241.3 0)
@@ -14264,5 +13971,297 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 153.67 110.49)
+		(uuid "c5771ca6-4bce-462a-ab0c-4951684bc7ec")
+	)
+	(label "HV_BANK_2_CURRENT_SENSE"
+		(at 146.05 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "050ba966-46ee-493d-b35c-b86e6d00c6e2")
+	)
+	(label "5V_SENSE"
+		(at 146.05 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e27c0476-1f4f-44cc-8568-56da7059e39a")
+	)
+	(label "24V_SENSE"
+		(at 146.05 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "726a54ed-afd5-48f5-94f7-367ce1896b46")
+	)
+	(label "5V_LOGIC_SENSE"
+		(at 146.05 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0dab3b3c-7080-4d71-a514-f7201b81f53f")
+	)
+	(label "5V_PORT_SENSE"
+		(at 196.85 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bab014e-a20f-48b7-988b-3f27e01e8eeb")
+	)
+	(label "PROGRAMN"
+		(at 196.85 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fef579a5-6a3a-4ebc-944a-1ade8c5016eb")
+	)
+	(wire
+		(pts
+			(xy 189.23 57.15) (xy 196.85 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c40004e4-4830-4fff-9a83-c41adab014f2")
+	)
+	(label "INITN"
+		(at 196.85 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dc10d75-7b22-4b49-96f9-3ad7637a874c")
+	)
+	(label "RX_PASSTHROUGH_ENABLE"
+		(at 196.85 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f91f099-a214-494d-9451-997084cc393d")
+	)
+	(label "PORT_7{slash}8_VSENSE"
+		(at 146.05 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc88a891-03d5-4b97-9e4f-5e8b99a2847e")
+	)
+	(label "HV_BANK_1_CURRENT_SENSE"
+		(at 196.85 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ff2611c-1fab-412d-af3c-da6e7449537e")
+	)
+	(label "LV_BANK_1_CURRENT_SENSE"
+		(at 196.85 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d6f0da3-d769-4984-9db1-d5670f658aaf")
+	)
+	(label "CCLK"
+		(at 196.85 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0527bf3-0f42-4880-bf98-069ecc25512f")
+	)
+	(label "SN"
+		(at 196.85 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "860ab849-9e56-4dcf-a689-4f18f2b8b1a0")
+	)
+	(label "FPGA_CLOCK"
+		(at 196.85 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f08d3db-675b-4886-8ba4-1c120945b262")
+	)
+	(label "FAULT_N_HV_BANK_1"
+		(at 146.05 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7ed4ae3-f1c0-4ef8-a8cc-aa053e98b58c")
+	)
+	(label "FAULT_N_HV_BANK_2"
+		(at 146.05 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1c86757-88b8-49e9-82fc-7767c6320d91")
+	)
+	(label "LED_G"
+		(at 146.05 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfd51e58-7e34-478d-8d9d-94514333b7fc")
+	)
+	(label "LED_R"
+		(at 146.05 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa295cdf-c922-4ebf-b9b7-452b5d3a450c")
+	)
+	(wire
+		(pts
+			(xy 189.23 77.47) (xy 196.85 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1dd46d5-fab5-4f17-85e4-a73174e970c8")
+	)
+	(label "CONFIG_OE_N"
+		(at 196.85 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8419143c-fb4c-4504-b6cd-a50931d1e05e")
+	)
+	(wire
+		(pts
+			(xy 189.23 80.01) (xy 196.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5832aa-e265-42ca-a113-bb1c06927ad3")
+	)
+	(label "CONFIG_CLR_N"
+		(at 196.85 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1c6af1e-5bed-4b54-af4b-7c49b1b1caaa")
+	)
+	(label "CONFIG_UPDATE"
+		(at 196.85 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2654963-a7d3-4713-ad24-e6c8604a88e3")
+	)
+	(label "LED_B"
+		(at 196.85 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "053fb559-93d7-4aaf-92fc-f9c8fe616f91")
+	)
+	(no_connect
+		(at 153.67 102.87)
+		(uuid "d3a855b9-6239-43f4-bb5f-d52b08fcb82c")
+	)
+	(label "FAULT_N_LV_BANK_2"
+		(at 196.85 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30b9fdc7-7f7f-422f-a14f-296c9b2baedb")
+	)
+	(label "FAULT_N_LV_BANK_1"
+		(at 196.85 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53d1707c-b2da-4ca8-9b40-8ad1e4da61a9")
+	)
+	(no_connect
+		(at 189.23 115.57)
+		(uuid "4854b46e-f15b-4e58-b539-733e5c3e2b3e")
+	)
+	(label "VCXO_TRIM"
+		(at 196.85 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f727094b-2fa3-49e5-b4cb-55cf42733899")
 	)
 )
